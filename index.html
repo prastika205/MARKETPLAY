@@ -1,0 +1,1411 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SKIN1004 - 100% Natural Madagascar Centella</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<script src="https://code.iconify.design/3/3.1.0/iconify.min.js"></script>
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+:root{--pink-50:#fef8fb;--pink-100:#fdeef5;--pink-200:#fbddef;--pink-300:#f5c6df;--pink-400:#efa0c7;--pink-500:#e87aad;--pink-600:#d4588e;--pink-700:#b84575;--pink-800:#9d174d;--pink-900:#831843;--dark:#1a1a2e;--gray-50:#fafafa;--gray-100:#f5f5f5;--gray-200:#e5e5e5;--gray-300:#d4d4d4;--gray-400:#a3a3a3;--gray-500:#737373;--gray-600:#525252;--gray-700:#404040;--gray-800:#262626;--white:#ffffff;--line-centella:#f97316;--line-poremizing:#ec4899;--line-hyalucica:#3b82f6;--line-brightening:#78716c;--line-probiocica:#92400e;--line-teatrica:#22c55e}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',sans-serif;color:var(--gray-800);background:var(--white);line-height:1.6;overflow-x:hidden}
+.page{display:none}.page.active{display:block}
+.page-transition-overlay{position:fixed;inset:0;background:linear-gradient(135deg,var(--pink-400),var(--pink-300));z-index:9999;transform:scaleY(0);transform-origin:bottom;transition:transform .5s cubic-bezier(.65,0,.35,1);pointer-events:none}
+.page-transition-overlay.active{transform:scaleY(1);transform-origin:top}
+.announcement-bar{background:linear-gradient(90deg,var(--pink-500),var(--pink-400),var(--pink-500));background-size:200% 100%;animation:shimmer 3s ease infinite;color:white;text-align:center;padding:8px 16px;font-size:12px;font-weight:500;letter-spacing:.05em;position:relative;z-index:100}
+.announcement-bar span{margin:0 12px}.announcement-bar .divider{opacity:.5}
+@keyframes shimmer{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+.header{background:rgba(255,255,255,.95);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border-bottom:1px solid var(--pink-100);position:sticky;top:0;z-index:90;transition:box-shadow .3s ease}
+.header.scrolled{box-shadow:0 4px 30px rgba(212,88,142,.06)}
+.nav-container{max-width:1400px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:0 24px;height:70px}
+.logo{display:flex;align-items:center;gap:4px;text-decoration:none;flex-shrink:0;cursor:pointer}
+.logo-text{font-family:'Playfair Display',serif;font-size:26px;font-weight:600;color:var(--pink-700);letter-spacing:-.02em}
+.logo-sub{font-size:8px;color:var(--pink-400);letter-spacing:.15em;text-transform:uppercase;display:block;margin-top:-4px}
+.nav-links{display:flex;gap:32px;list-style:none;align-items:center}
+.nav-links a{text-decoration:none;color:var(--gray-700);font-size:13px;font-weight:500;letter-spacing:.03em;text-transform:uppercase;position:relative;padding:4px 0;transition:color .3s ease;cursor:pointer}
+.nav-links a::after{content:'';position:absolute;bottom:-2px;left:0;width:0;height:2px;background:var(--pink-400);transition:width .3s ease;border-radius:2px}
+.nav-links a:hover{color:var(--pink-600)}.nav-links a:hover::after{width:100%}
+.nav-icons{display:flex;gap:16px;align-items:center}
+.nav-icon{background:none;border:none;cursor:pointer;color:var(--gray-600);transition:color .3s ease,transform .2s ease;position:relative;display:flex;align-items:center}
+.nav-icon:hover{color:var(--pink-500);transform:translateY(-1px)}
+.cart-count{position:absolute;top:-6px;right:-8px;background:var(--pink-500);color:white;font-size:9px;font-weight:700;width:16px;height:16px;border-radius:50%;display:flex;align-items:center;justify-content:center}
+.mobile-menu-btn{display:none;background:none;border:none;cursor:pointer;color:var(--gray-700)}
+.search-overlay{position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,.4);z-index:200;display:none;align-items:flex-start;justify-content:center;padding-top:120px;animation:fadeIn .3s ease}
+.search-overlay.active{display:flex}
+.search-box{background:white;border-radius:20px;padding:32px;width:90%;max-width:600px;box-shadow:0 25px 80px rgba(0,0,0,.12);animation:slideDown .3s ease}
+.search-box input{width:100%;padding:16px 20px;border:2px solid var(--pink-200);border-radius:12px;font-size:16px;font-family:'Inter',sans-serif;outline:none;transition:border-color .3s ease}
+.search-box input:focus{border-color:var(--pink-400)}.search-box input::placeholder{color:var(--pink-300)}
+.hero-slider{position:relative;overflow:hidden;height:85vh;min-height:550px;max-height:800px}
+.slider-track{display:flex;height:100%;transition:transform .8s cubic-bezier(.65,0,.35,1)}
+.slide{min-width:100%;height:100%;position:relative}.slide-bg{width:100%;height:100%;object-fit:cover}
+.slide-overlay{position:absolute;inset:0;display:flex;align-items:center}
+.slide-overlay.pink-overlay{background:linear-gradient(135deg,rgba(212,88,142,.72) 0%,rgba(232,122,173,.5) 50%,rgba(245,198,223,.3) 100%)}
+.slide-overlay.light-overlay{background:linear-gradient(135deg,rgba(254,248,251,.85) 0%,rgba(253,238,245,.7) 50%,rgba(245,198,223,.3) 100%)}
+.slide-overlay.dark-overlay{background:linear-gradient(135deg,rgba(26,26,46,.72) 0%,rgba(184,69,117,.45) 100%)}
+.slide-content{max-width:1400px;margin:0 auto;padding:0 60px;width:100%}
+.slide-tag{display:inline-block;padding:6px 16px;border-radius:50px;font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;margin-bottom:20px}
+.slide-tag.white{background:rgba(255,255,255,.2);color:white;border:1px solid rgba(255,255,255,.3)}
+.slide-tag.pink{background:var(--pink-500);color:white}.slide-tag.dark{background:var(--dark);color:white}
+.slide-title{font-family:'Playfair Display',serif;font-size:clamp(36px,6vw,72px);font-weight:600;line-height:1.05;margin-bottom:20px;letter-spacing:-.02em}
+.slide-title.white{color:white}.slide-title.dark{color:var(--dark)}.slide-title em{font-style:italic;color:var(--pink-200)}
+.slide-desc{font-size:16px;max-width:500px;margin-bottom:32px;line-height:1.7}
+.slide-desc.white{color:rgba(255,255,255,.88)}.slide-desc.dark{color:var(--gray-600)}
+.slide-btn{display:inline-flex;align-items:center;gap:10px;padding:14px 32px;border-radius:50px;text-decoration:none;font-size:13px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;transition:all .3s ease;border:none;cursor:pointer}
+.slide-btn.white{background:white;color:var(--pink-700)}.slide-btn.white:hover{background:var(--pink-50);transform:translateY(-2px);box-shadow:0 10px 30px rgba(0,0,0,.15)}
+.slide-btn.pink{background:var(--pink-500);color:white}.slide-btn.pink:hover{background:var(--pink-600);transform:translateY(-2px);box-shadow:0 10px 30px rgba(212,88,142,.25)}
+.slider-dots{position:absolute;bottom:30px;left:50%;transform:translateX(-50%);display:flex;gap:10px;z-index:10}
+.slider-dot{width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,.4);border:none;cursor:pointer;transition:all .3s ease}
+.slider-dot.active{background:white;width:30px;border-radius:10px}
+.slider-dot.dark-dot{background:rgba(0,0,0,.15)}.slider-dot.dark-dot.active{background:var(--pink-500)}
+.slider-arrows{position:absolute;top:50%;transform:translateY(-50%);width:100%;display:flex;justify-content:space-between;padding:0 20px;z-index:10;pointer-events:none}
+.slider-arrow{width:50px;height:50px;border-radius:50%;background:rgba(255,255,255,.85);border:none;cursor:pointer;display:flex;align-items:center;justify-content:center;color:var(--pink-600);transition:all .3s ease;pointer-events:all;box-shadow:0 4px 15px rgba(0,0,0,.08)}
+.slider-arrow:hover{background:var(--pink-500);color:white;transform:scale(1.1)}
+.category-bar{background:white;border-bottom:1px solid var(--pink-100);padding:0 24px}
+.category-bar-inner{max-width:1400px;margin:0 auto;display:flex;justify-content:center;gap:6px;padding:16px 0;overflow-x:auto}
+.cat-item{display:flex;flex-direction:column;align-items:center;gap:8px;text-decoration:none;padding:12px 16px;border-radius:16px;transition:all .3s ease;min-width:80px}
+.cat-item:hover{background:var(--pink-50);transform:translateY(-2px)}
+.cat-icon{width:48px;height:48px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:22px;transition:all .3s ease;border:2px solid transparent}
+.cat-icon.centella{background:#fff7ed;border-color:#fed7aa}.cat-icon.poremizing{background:#fdf2f8;border-color:#fbcfe8}
+.cat-icon.hyalucica{background:#eff6ff;border-color:#bfdbfe}.cat-icon.brightening{background:#f7f7f6;border-color:#d6d3d1}
+.cat-icon.probiocica{background:#fef3c7;border-color:#fcd34d}.cat-icon.teatrica{background:#f0fdf4;border-color:#bbf7d0}
+.cat-icon.sunscreen{background:#fef9c3;border-color:#fde68a}.cat-icon.sets{background:var(--pink-50);border-color:var(--pink-200)}
+.cat-item:hover .cat-icon{transform:scale(1.08);box-shadow:0 4px 12px rgba(0,0,0,.08)}
+.cat-label{font-size:10px;font-weight:600;color:var(--gray-600);text-transform:uppercase;letter-spacing:.04em;white-space:nowrap}
+.line-guide{background:var(--pink-50);padding:80px 24px}
+.line-guide-grid{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:repeat(6,1fr);gap:16px}
+.line-guide-card{border-radius:20px;padding:28px 20px;text-align:center;transition:all .4s ease;cursor:pointer;position:relative;overflow:hidden}
+.line-guide-card:hover{transform:translateY(-6px);box-shadow:0 15px 40px rgba(0,0,0,.08)}
+.line-guide-card.centella{background:linear-gradient(135deg,#fff7ed,#ffedd5);border:1px solid #fed7aa}
+.line-guide-card.poremizing{background:linear-gradient(135deg,#fdf2f8,#fce7f3);border:1px solid #fbcfe8}
+.line-guide-card.hyalucica{background:linear-gradient(135deg,#eff6ff,#dbeafe);border:1px solid #bfdbfe}
+.line-guide-card.brightening{background:linear-gradient(135deg,#f7f7f6,#e7e5e4);border:1px solid #d6d3d1}
+.line-guide-card.probiocica{background:linear-gradient(135deg,#fef3c7,#fde68a);border:1px solid #fcd34d}
+.line-guide-card.teatrica{background:linear-gradient(135deg,#f0fdf4,#dcfce7);border:1px solid #bbf7d0}
+.line-color-dot{width:40px;height:40px;border-radius:50%;margin:0 auto 14px;display:flex;align-items:center;justify-content:center;font-size:18px;box-shadow:0 4px 12px rgba(0,0,0,.1)}
+.line-color-dot.centella{background:var(--line-centella)}.line-color-dot.poremizing{background:var(--line-poremizing)}
+.line-color-dot.hyalucica{background:var(--line-hyalucica)}.line-color-dot.brightening{background:#a8a29e}
+.line-color-dot.probiocica{background:var(--line-probiocica)}.line-color-dot.teatrica{background:var(--line-teatrica)}
+.line-guide-card h4{font-size:14px;font-weight:700;margin-bottom:4px;color:var(--dark)}
+.line-guide-card .line-target{font-size:11px;color:var(--gray-500);margin-bottom:10px;line-height:1.4}
+.line-guide-card .line-products-count{font-size:10px;font-weight:600;text-transform:uppercase;letter-spacing:.08em;padding:4px 10px;border-radius:50px;display:inline-block}
+.line-guide-card.centella .line-products-count{background:#fed7aa;color:#9a3412}
+.line-guide-card.poremizing .line-products-count{background:#fbcfe8;color:#9d174d}
+.line-guide-card.hyalucica .line-products-count{background:#bfdbfe;color:#1e40af}
+.line-guide-card.brightening .line-products-count{background:#d6d3d1;color:#44403c}
+.line-guide-card.probiocica .line-products-count{background:#fcd34d;color:#78350f}
+.line-guide-card.teatrica .line-products-count{background:#bbf7d0;color:#166534}
+.line-guide-banner{max-width:1200px;margin:40px auto 0;border-radius:20px;overflow:hidden;position:relative}
+.line-guide-banner img{width:100%;height:auto;display:block;max-height:420px;object-fit:cover}
+.section{padding:80px 24px;max-width:1400px;margin:0 auto}.section-bg{background:var(--pink-50)}.section-full{max-width:100%}
+.section-header{text-align:center;margin-bottom:48px}
+.section-tag{display:inline-block;padding:5px 14px;background:var(--pink-100);color:var(--pink-700);border-radius:50px;font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;margin-bottom:12px}
+.section-title{font-family:'Playfair Display',serif;font-size:clamp(28px,4vw,42px);color:var(--dark);margin-bottom:12px;letter-spacing:-.02em}
+.section-subtitle{color:var(--gray-500);font-size:15px;max-width:500px;margin:0 auto}
+.line-tabs{display:flex;justify-content:center;gap:8px;margin-bottom:32px;flex-wrap:wrap}
+.line-tab{padding:10px 20px;border-radius:50px;font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;border:2px solid transparent;cursor:pointer;transition:all .3s ease;font-family:'Inter',sans-serif;background:white;color:var(--gray-600)}
+.line-tab:hover{transform:translateY(-1px)}
+.line-tab.active.centella{background:#fff7ed;border-color:var(--line-centella);color:#9a3412}
+.line-tab.active.poremizing{background:#fdf2f8;border-color:var(--line-poremizing);color:#9d174d}
+.line-tab.active.hyalucica{background:#eff6ff;border-color:var(--line-hyalucica);color:#1e40af}
+.line-tab.active.brightening{background:#f7f7f6;border-color:#a8a29e;color:#44403c}
+.line-tab.active.probiocica{background:#fef3c7;border-color:var(--line-probiocica);color:#78350f}
+.line-tab.active.teatrica{background:#f0fdf4;border-color:var(--line-teatrica);color:#166534}
+.line-tab.active.all-tab{background:var(--pink-50);border-color:var(--pink-400);color:var(--pink-700)}
+.filter-sort-bar{display:flex;gap:12px;margin-bottom:24px;flex-wrap:wrap;align-items:center}
+.filter-sort-bar select,.filter-sort-bar input{padding:10px 16px;border:2px solid var(--pink-200);border-radius:12px;font-size:13px;font-family:'Inter',sans-serif;outline:none;background:white;transition:border-color .3s ease;color:var(--gray-700)}
+.filter-sort-bar select:focus,.filter-sort-bar input:focus{border-color:var(--pink-400)}
+.filter-sort-bar label{font-size:12px;font-weight:600;color:var(--gray-500);text-transform:uppercase;letter-spacing:.05em}
+.filter-sort-bar .filter-group{display:flex;align-items:center;gap:6px}
+.filter-sort-bar input[type="number"]{width:120px}
+.active-filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.active-filter-tag{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;background:var(--pink-100);color:var(--pink-700);border-radius:50px;font-size:11px;font-weight:600;letter-spacing:.03em}
+.active-filter-tag button{background:none;border:none;cursor:pointer;color:var(--pink-500);font-size:14px;line-height:1;display:flex}
+.no-products-msg{text-align:center;padding:60px 20px;color:var(--gray-400);font-size:15px}
+.no-products-msg span{font-size:48px;display:block;margin-bottom:12px}
+.product-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.product-card{background:white;border-radius:20px;overflow:hidden;border:1px solid var(--pink-100);transition:all .4s cubic-bezier(.25,.46,.45,.94);cursor:pointer;position:relative}
+.product-card:hover{transform:translateY(-8px);box-shadow:0 20px 60px rgba(212,88,142,.1);border-color:var(--pink-200)}
+.product-badge{position:absolute;top:12px;left:12px;z-index:5;display:flex;flex-direction:column;gap:6px}
+.badge{padding:4px 10px;border-radius:6px;font-size:10px;font-weight:700;letter-spacing:.05em;text-transform:uppercase}
+.badge.bestseller{background:var(--pink-500);color:white}.badge.new{background:var(--dark);color:white}.badge.sale{background:#ef4444;color:white}
+.badge.line-centella{background:var(--line-centella);color:white}.badge.line-poremizing{background:var(--line-poremizing);color:white}
+.badge.line-hyalucica{background:var(--line-hyalucica);color:white}.badge.line-brightening{background:#78716c;color:white}
+.badge.line-probiocica{background:var(--line-probiocica);color:white}.badge.line-teatrica{background:var(--line-teatrica);color:white}
+.product-wishlist{position:absolute;top:12px;right:12px;z-index:5;width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,.9);border:none;cursor:pointer;display:flex;align-items:center;justify-content:center;color:var(--gray-400);transition:all .3s ease;opacity:0}
+.product-card:hover .product-wishlist{opacity:1}.product-wishlist:hover{color:var(--pink-500);transform:scale(1.1)}.product-wishlist.liked{color:var(--pink-500);opacity:1}
+.product-img-wrap{position:relative;aspect-ratio:1;overflow:hidden;background:var(--pink-50)}
+.product-img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.product-card:hover .product-img{transform:scale(1.08)}
+.product-quick-add{position:absolute;bottom:0;left:0;right:0;padding:12px;transform:translateY(100%);transition:transform .3s ease}
+.product-card:hover .product-quick-add{transform:translateY(0)}
+.quick-add-btn{width:100%;padding:12px;background:var(--pink-500);color:white;border:none;border-radius:12px;font-size:12px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;cursor:pointer;transition:background .3s ease;font-family:'Inter',sans-serif}
+.quick-add-btn:hover{background:var(--pink-600)}
+.product-info{padding:16px 18px 20px}
+.product-brand{font-size:10px;font-weight:600;color:var(--pink-400);letter-spacing:.1em;text-transform:uppercase;margin-bottom:4px}
+.product-name{font-size:13px;font-weight:500;color:var(--gray-800);margin-bottom:4px;line-height:1.4}
+.product-desc{font-size:11px;color:var(--gray-400);margin-bottom:8px;line-height:1.4}
+.product-rating{display:flex;align-items:center;gap:4px;margin-bottom:8px}
+.stars{color:#f59e0b;font-size:12px;display:flex;gap:1px}.rating-count{font-size:11px;color:var(--gray-400)}
+.product-price{display:flex;align-items:center;gap:8px}
+.price-current{font-size:15px;font-weight:700;color:var(--pink-700)}.price-original{font-size:12px;color:var(--gray-400);text-decoration:line-through}.price-discount{font-size:11px;font-weight:700;color:#ef4444}
+.bundle-section{background:linear-gradient(135deg,#fff7ed,var(--pink-50),#eff6ff);padding:80px 24px}
+.bundle-grid{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.bundle-card{background:white;border-radius:24px;overflow:hidden;border:2px solid var(--pink-100);transition:all .4s ease;position:relative}
+.bundle-card:hover{transform:translateY(-8px);box-shadow:0 20px 60px rgba(212,88,142,.12);border-color:var(--pink-300)}
+.bundle-card.featured{border-color:var(--pink-400);box-shadow:0 8px 40px rgba(212,88,142,.1)}
+.bundle-badge{position:absolute;top:16px;right:16px;padding:6px 14px;border-radius:50px;font-size:11px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;z-index:2}
+.bundle-badge.hot{background:#ef4444;color:white}.bundle-badge.value{background:var(--pink-500);color:white}.bundle-badge.starter{background:var(--dark);color:white}
+.bundle-images{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;padding:20px 20px 0}
+.bundle-images img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:12px}
+.bundle-content{padding:20px 24px 28px}
+.bundle-name{font-family:'Playfair Display',serif;font-size:22px;font-weight:600;color:var(--dark);margin-bottom:4px}
+.bundle-desc{font-size:13px;color:var(--gray-500);margin-bottom:12px;line-height:1.5}
+.bundle-items{font-size:11px;color:var(--gray-400);margin-bottom:16px;line-height:1.6}
+.bundle-pricing{display:flex;align-items:baseline;gap:10px;margin-bottom:16px}
+.bundle-price-current{font-size:24px;font-weight:700;color:var(--pink-700)}
+.bundle-price-original{font-size:14px;color:var(--gray-400);text-decoration:line-through}
+.bundle-save{font-size:12px;font-weight:700;color:#ef4444;background:#fef2f2;padding:3px 8px;border-radius:6px}
+.bundle-add-btn{width:100%;padding:14px;background:var(--pink-500);color:white;border:none;border-radius:14px;font-size:13px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;cursor:pointer;transition:all .3s ease;font-family:'Inter',sans-serif;display:flex;align-items:center;justify-content:center;gap:8px}
+.bundle-add-btn:hover{background:var(--pink-600);transform:translateY(-2px);box-shadow:0 8px 25px rgba(212,88,142,.25)}
+.benefits-bar{background:white;border-top:1px solid var(--pink-100);border-bottom:1px solid var(--pink-100);padding:32px 24px}
+.benefits-grid{max-width:1400px;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.benefit-item{display:flex;align-items:center;gap:16px;padding:8px}
+.benefit-icon{width:48px;height:48px;border-radius:12px;background:var(--pink-50);display:flex;align-items:center;justify-content:center;color:var(--pink-500);font-size:22px;flex-shrink:0}
+.benefit-text h4{font-size:13px;font-weight:600;color:var(--gray-800);margin-bottom:2px}.benefit-text p{font-size:11px;color:var(--gray-500)}
+.featured-banner{display:grid;grid-template-columns:1fr 1fr;gap:0;border-radius:24px;overflow:hidden;margin:0 24px;max-width:1400px;margin-left:auto;margin-right:auto}
+.banner-image{width:100%;height:100%;min-height:400px;object-fit:cover}
+.banner-content{background:linear-gradient(135deg,var(--pink-700),var(--pink-500));padding:60px;display:flex;flex-direction:column;justify-content:center;color:white}
+.banner-content .section-tag{background:rgba(255,255,255,.15);color:white;margin-bottom:16px}
+.banner-content h2{font-family:'Playfair Display',serif;font-size:clamp(28px,3.5vw,44px);margin-bottom:16px;line-height:1.1}
+.banner-content p{font-size:15px;opacity:.88;margin-bottom:28px;line-height:1.7}
+.banner-btn{display:inline-flex;align-items:center;gap:8px;padding:14px 28px;background:white;color:var(--pink-700);border:none;border-radius:50px;font-size:13px;font-weight:600;cursor:pointer;transition:all .3s ease;text-transform:uppercase;letter-spacing:.05em;align-self:flex-start;font-family:'Inter',sans-serif}
+.banner-btn:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(0,0,0,.15)}
+.ingredients-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.ingredient-card{background:white;border-radius:20px;overflow:hidden;border:1px solid var(--pink-100);transition:all .4s ease}
+.ingredient-card:hover{transform:translateY(-6px);box-shadow:0 15px 50px rgba(212,88,142,.08)}
+.ingredient-img{width:100%;height:220px;object-fit:cover}
+.ingredient-content{padding:24px}
+.ingredient-content h3{font-family:'Playfair Display',serif;font-size:22px;color:var(--dark);margin-bottom:8px}
+.ingredient-content p{font-size:13px;color:var(--gray-500);line-height:1.7;margin-bottom:16px}
+.ingredient-link{font-size:12px;font-weight:600;color:var(--pink-500);text-decoration:none;text-transform:uppercase;letter-spacing:.05em;display:inline-flex;align-items:center;gap:6px;transition:gap .3s ease;cursor:pointer}
+.ingredient-link:hover{gap:10px}
+.testimonial-section{background:linear-gradient(135deg,var(--pink-700),var(--pink-500),var(--pink-400));padding:80px 24px}
+.testimonial-grid{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.testimonial-card{background:rgba(255,255,255,.1);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.2);border-radius:20px;padding:32px;color:white}
+.testimonial-stars{display:flex;gap:2px;margin-bottom:16px;color:#fbbf24;font-size:16px}
+.testimonial-text{font-size:14px;line-height:1.8;opacity:.9;margin-bottom:20px;font-style:italic}
+.testimonial-author{display:flex;align-items:center;gap:12px}
+.testimonial-avatar{width:40px;height:40px;border-radius:50%;object-fit:cover;border:2px solid rgba(255,255,255,.3)}
+.testimonial-name{font-size:13px;font-weight:600}.testimonial-skin{font-size:11px;opacity:.7}
+.insta-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:4px}
+.insta-item{position:relative;aspect-ratio:1;overflow:hidden;cursor:pointer}
+.insta-item img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}.insta-item:hover img{transform:scale(1.1)}
+.insta-overlay{position:absolute;inset:0;background:rgba(232,122,173,.5);display:flex;align-items:center;justify-content:center;opacity:0;transition:opacity .3s ease;color:white;font-size:24px}
+.insta-item:hover .insta-overlay{opacity:1}
+.newsletter-section{background:var(--pink-50);padding:80px 24px;text-align:center}
+.newsletter-form{display:flex;max-width:500px;margin:24px auto 0;gap:8px}
+.newsletter-form input{flex:1;padding:14px 20px;border:2px solid var(--pink-200);border-radius:12px;font-size:14px;font-family:'Inter',sans-serif;outline:none;background:white;transition:border-color .3s ease}
+.newsletter-form input:focus{border-color:var(--pink-400)}
+.newsletter-form button{padding:14px 28px;background:var(--pink-500);color:white;border:none;border-radius:12px;font-size:13px;font-weight:600;cursor:pointer;transition:all .3s ease;font-family:'Inter',sans-serif;text-transform:uppercase;letter-spacing:.05em;white-space:nowrap}
+.newsletter-form button:hover{background:var(--pink-600);transform:translateY(-1px)}
+.footer{background:var(--dark);color:rgba(255,255,255,.7);padding:60px 24px 0}
+.footer-grid{max-width:1400px;margin:0 auto;display:grid;grid-template-columns:2fr 1fr 1fr 1fr 1fr;gap:40px;padding-bottom:40px;border-bottom:1px solid rgba(255,255,255,.1)}
+.footer-brand .logo-text{color:var(--pink-400);font-size:22px}
+.footer-brand p{font-size:13px;line-height:1.7;margin-top:12px;max-width:300px}
+.footer-social{display:flex;gap:12px;margin-top:20px}
+.footer-social a{width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,.1);display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,.7);text-decoration:none;transition:all .3s ease;font-size:16px}
+.footer-social a:hover{background:var(--pink-500);color:white}
+.footer-col h4{color:white;font-size:13px;font-weight:600;text-transform:uppercase;letter-spacing:.1em;margin-bottom:16px}
+.footer-col a{display:block;color:rgba(255,255,255,.5);text-decoration:none;font-size:13px;padding:4px 0;transition:color .3s ease;cursor:pointer}
+.footer-col a:hover{color:var(--pink-300)}
+.footer-bottom{max-width:1400px;margin:0 auto;padding:20px 0;display:flex;justify-content:space-between;align-items:center;font-size:12px}
+.footer-payments{display:flex;gap:12px;font-size:24px;color:rgba(255,255,255,.4)}
+.pdp-page{min-height:100vh;background:var(--white)}
+.pdp-top{max-width:1200px;margin:0 auto;padding:32px 24px 0}
+.pdp-back-btn{display:inline-flex;align-items:center;gap:8px;padding:10px 20px;background:var(--pink-50);color:var(--pink-700);border:1px solid var(--pink-200);border-radius:50px;font-size:12px;font-weight:600;cursor:pointer;transition:all .3s ease;font-family:'Inter',sans-serif;text-transform:uppercase;letter-spacing:.05em;margin-bottom:24px}
+.pdp-back-btn:hover{background:var(--pink-100);transform:translateX(-4px)}
+.pdp-main{display:grid;grid-template-columns:1fr 1fr;gap:48px;max-width:1200px;margin:0 auto;padding:0 24px 60px}
+.pdp-gallery{position:relative}
+.pdp-main-img-wrap{position:relative;aspect-ratio:1;border-radius:20px;overflow:hidden;background:var(--pink-50);cursor:zoom-in}
+.pdp-main-img{width:100%;height:100%;object-fit:cover;transition:transform .3s ease}
+.pdp-main-img-wrap:hover .pdp-main-img{transform:scale(1.05)}
+.pdp-thumbnails{display:flex;gap:8px;margin-top:12px}
+.pdp-thumb{width:72px;height:72px;border-radius:12px;overflow:hidden;border:2px solid var(--pink-100);cursor:pointer;transition:all .3s ease;opacity:.6;flex-shrink:0}
+.pdp-thumb.active{border-color:var(--pink-400);opacity:1}
+.pdp-thumb:hover{opacity:1;border-color:var(--pink-300)}
+.pdp-thumb img{width:100%;height:100%;object-fit:cover}
+.pdp-zoom-hint{position:absolute;bottom:16px;right:16px;background:rgba(255,255,255,.85);backdrop-filter:blur(8px);padding:6px 12px;border-radius:8px;font-size:11px;color:var(--gray-600);display:flex;align-items:center;gap:4px;pointer-events:none}
+.pdp-info{padding-top:8px}
+.pdp-brand{font-size:11px;font-weight:600;color:var(--pink-400);letter-spacing:.1em;text-transform:uppercase;margin-bottom:6px}
+.pdp-name{font-family:'Playfair Display',serif;font-size:clamp(24px,3vw,34px);color:var(--dark);line-height:1.2;margin-bottom:8px}
+.pdp-line-badge{display:inline-block;padding:4px 12px;border-radius:50px;font-size:11px;font-weight:600;letter-spacing:.05em;margin-bottom:16px}
+.pdp-desc{font-size:14px;color:var(--gray-600);line-height:1.7;margin-bottom:20px}
+.pdp-rating{display:flex;align-items:center;gap:8px;margin-bottom:20px;padding-bottom:20px;border-bottom:1px solid var(--pink-100)}
+.pdp-rating .stars{font-size:16px}.pdp-rating-count{font-size:13px;color:var(--gray-500)}
+.pdp-price-block{margin-bottom:24px}
+.pdp-price-current{font-size:28px;font-weight:700;color:var(--pink-700)}
+.pdp-price-original{font-size:16px;color:var(--gray-400);text-decoration:line-through;margin-left:10px}
+.pdp-price-discount{font-size:13px;font-weight:700;color:#ef4444;margin-left:8px}
+.pdp-qty-row{display:flex;align-items:center;gap:16px;margin-bottom:20px}
+.pdp-qty-label{font-size:13px;font-weight:600;color:var(--gray-700)}
+.pdp-qty-control{display:flex;align-items:center;border:2px solid var(--pink-200);border-radius:12px;overflow:hidden}
+.pdp-qty-btn{width:40px;height:40px;background:var(--pink-50);border:none;cursor:pointer;font-size:18px;color:var(--pink-600);display:flex;align-items:center;justify-content:center;transition:background .2s ease}
+.pdp-qty-btn:hover{background:var(--pink-100)}
+.pdp-qty-input{width:50px;height:40px;text-align:center;border:none;font-size:15px;font-weight:600;font-family:'Inter',sans-serif;outline:none;color:var(--gray-800)}
+.pdp-actions{display:flex;gap:12px;margin-bottom:24px}
+.pdp-add-cart{flex:1;padding:16px;background:var(--pink-500);color:white;border:none;border-radius:14px;font-size:14px;font-weight:600;cursor:pointer;transition:all .3s ease;font-family:'Inter',sans-serif;display:flex;align-items:center;justify-content:center;gap:8px;text-transform:uppercase;letter-spacing:.05em}
+.pdp-add-cart:hover{background:var(--pink-600);transform:translateY(-2px);box-shadow:0 8px 25px rgba(212,88,142,.25)}
+.pdp-buy-now{flex:1;padding:16px;background:var(--dark);color:white;border:none;border-radius:14px;font-size:14px;font-weight:600;cursor:pointer;transition:all .3s ease;font-family:'Inter',sans-serif;display:flex;align-items:center;justify-content:center;gap:8px;text-transform:uppercase;letter-spacing:.05em}
+.pdp-buy-now:hover{background:#2a2a4a;transform:translateY(-2px);box-shadow:0 8px 25px rgba(26,26,46,.3)}
+.pdp-wish-btn{width:56px;height:56px;border-radius:14px;border:2px solid var(--pink-200);background:white;cursor:pointer;display:flex;align-items:center;justify-content:center;color:var(--gray-400);transition:all .3s ease;flex-shrink:0}
+.pdp-wish-btn:hover{border-color:var(--pink-400);color:var(--pink-500)}
+.pdp-wish-btn.liked{color:var(--pink-500);border-color:var(--pink-400);background:var(--pink-50)}
+.pdp-benefits{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:24px}
+.pdp-benefit{display:flex;align-items:center;gap:6px;font-size:11px;color:var(--gray-600);padding:8px 10px;background:var(--pink-50);border-radius:8px}
+.pdp-benefit span:first-child{font-size:14px}
+.ulasan-section{max-width:1200px;margin:0 auto;padding:48px 24px 80px}
+.ulasan-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:36px;padding-bottom:20px;border-bottom:2px solid var(--pink-100)}
+.ulasan-header-left{display:flex;align-items:center;gap:16px}
+.ulasan-header-left h2{font-family:'Playfair Display',serif;font-size:28px;color:var(--dark)}
+.ulasan-count-badge{background:var(--pink-100);color:var(--pink-700);padding:6px 14px;border-radius:50px;font-size:12px;font-weight:700}
+.ulasan-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.ulasan-list{display:flex;flex-direction:column;gap:20px}
+.ulasan-card{background:var(--pink-50);border-radius:16px;padding:24px;border:1px solid var(--pink-100);transition:all .3s ease}
+.ulasan-card:hover{border-color:var(--pink-200);box-shadow:0 8px 30px rgba(212,88,142,.06)}
+.ulasan-card-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+.ulasan-card-author{display:flex;align-items:center;gap:12px}
+.ulasan-avatar{width:44px;height:44px;border-radius:50%;object-fit:cover;border:2px solid var(--pink-200)}
+.ulasan-author-info h4{font-size:14px;font-weight:600;color:var(--gray-800)}
+.ulasan-author-info span{font-size:11px;color:var(--gray-400)}
+.ulasan-card-date{font-size:11px;color:var(--gray-400);font-weight:500}
+.ulasan-card-stars{color:#f59e0b;font-size:14px;display:flex;gap:2px;margin-bottom:10px}
+.ulasan-card-text{font-size:14px;color:var(--gray-700);line-height:1.8}
+.ulasan-empty{text-align:center;padding:40px;color:var(--gray-400);font-size:14px}
+.ulasan-empty span{font-size:40px;display:block;margin-bottom:8px}
+.ulasan-form-wrap{background:white;border:2px solid var(--pink-100);border-radius:20px;padding:32px;position:sticky;top:100px}
+.ulasan-form-wrap h3{font-family:'Playfair Display',serif;font-size:22px;color:var(--dark);margin-bottom:6px}
+.ulasan-form-wrap .ulasan-form-sub{font-size:13px;color:var(--gray-500);margin-bottom:24px}
+.ulasan-form{display:flex;flex-direction:column;gap:16px}
+.ulasan-form input,.ulasan-form textarea{width:100%;padding:12px 16px;border:2px solid var(--pink-200);border-radius:12px;font-size:14px;font-family:'Inter',sans-serif;outline:none;transition:border-color .3s ease;background:white}
+.ulasan-form input:focus,.ulasan-form textarea:focus{border-color:var(--pink-400)}
+.ulasan-form textarea{resize:vertical;min-height:100px}
+.ulasan-form label{font-size:12px;font-weight:600;color:var(--gray-600);text-transform:uppercase;letter-spacing:.05em;display:block;margin-bottom:6px}
+.ulasan-star-input{display:flex;gap:6px;align-items:center}
+.ulasan-star-input button{background:none;border:none;cursor:pointer;font-size:28px;color:var(--gray-300);transition:color .2s ease,transform .2s ease;padding:0;line-height:1}
+.ulasan-star-input button.active,.ulasan-star-input button:hover{color:#f59e0b;transform:scale(1.15)}
+.ulasan-star-label{font-size:12px;color:var(--gray-400);margin-left:8px;font-weight:500}
+.ulasan-submit{padding:14px 28px;background:var(--pink-500);color:white;border:none;border-radius:12px;font-size:13px;font-weight:700;cursor:pointer;transition:all .3s ease;font-family:'Inter',sans-serif;text-transform:uppercase;letter-spacing:.08em;display:flex;align-items:center;justify-content:center;gap:8px}
+.ulasan-submit:hover{background:var(--pink-600);transform:translateY(-2px);box-shadow:0 8px 25px rgba(212,88,142,.25)}
+.detail-ulasan-section{max-width:1000px;margin:0 auto;padding:60px 24px 80px}
+.detail-ulasan-section .section-header{margin-bottom:40px}
+.detail-ulasan-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.detail-ulasan-card{background:rgba(255,255,255,.08);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:24px;color:white;transition:all .3s ease}
+.detail-ulasan-card:hover{border-color:rgba(255,255,255,.25);background:rgba(255,255,255,.12)}
+.detail-ulasan-card .ulasan-card-top{margin-bottom:10px}
+.detail-ulasan-card .ulasan-author-info h4{color:white}
+.detail-ulasan-card .ulasan-author-info span{color:rgba(255,255,255,.5)}
+.detail-ulasan-card .ulasan-card-date{color:rgba(255,255,255,.4)}
+.detail-ulasan-card .ulasan-card-stars{color:#fbbf24}
+.detail-ulasan-card .ulasan-card-text{color:rgba(255,255,255,.85);line-height:1.8}
+.detail-ulasan-card .ulasan-card-product{font-size:11px;color:var(--pink-300);font-weight:600;margin-top:10px;padding-top:10px;border-top:1px solid rgba(255,255,255,.1)}
+.detail-ulasan-empty{text-align:center;padding:40px;color:rgba(255,255,255,.4);font-size:14px}
+.detail-ulasan-empty span{font-size:40px;display:block;margin-bottom:8px}
+.lightbox{position:fixed;inset:0;background:rgba(0,0,0,.92);z-index:500;display:none;align-items:center;justify-content:center;padding:40px}
+.lightbox.active{display:flex}
+.lightbox-close{position:absolute;top:20px;right:20px;width:48px;height:48px;border-radius:50%;background:rgba(255,255,255,.1);border:none;cursor:pointer;color:white;font-size:24px;display:flex;align-items:center;justify-content:center;transition:background .3s ease;z-index:5}
+.lightbox-close:hover{background:rgba(255,255,255,.25)}
+.lightbox-img{max-width:90%;max-height:85vh;object-fit:contain;border-radius:8px;transition:transform .3s ease;cursor:grab}
+.lightbox-img.zoomed{transform:scale(2);cursor:zoom-out}
+.lightbox-nav{position:absolute;top:50%;transform:translateY(-50%);width:100%;display:flex;justify-content:space-between;padding:0 16px;pointer-events:none}
+.lightbox-arrow{width:48px;height:48px;border-radius:50%;background:rgba(255,255,255,.15);border:none;cursor:pointer;color:white;display:flex;align-items:center;justify-content:center;pointer-events:all;transition:background .3s ease}
+.lightbox-arrow:hover{background:rgba(255,255,255,.3)}
+.lightbox-counter{position:absolute;bottom:20px;left:50%;transform:translateX(-50%);color:rgba(255,255,255,.7);font-size:13px;font-weight:500}
+.checkout-modal{position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:450;display:none;align-items:center;justify-content:center;padding:20px}
+.checkout-modal.active{display:flex}
+.checkout-box{background:white;border-radius:24px;max-width:520px;width:100%;padding:40px;position:relative;animation:popIn .4s cubic-bezier(.34,1.56,.64,1);max-height:90vh;overflow-y:auto}
+.checkout-box h2{font-family:'Playfair Display',serif;font-size:28px;color:var(--dark);margin-bottom:8px}
+.checkout-box .checkout-subtitle{font-size:14px;color:var(--gray-500);margin-bottom:24px}
+.checkout-product{display:flex;gap:16px;padding:16px;background:var(--pink-50);border-radius:14px;margin-bottom:24px}
+.checkout-product img{width:80px;height:80px;border-radius:10px;object-fit:cover}
+.checkout-product-info h4{font-size:14px;font-weight:600;color:var(--gray-800);margin-bottom:4px}
+.checkout-product-info p{font-size:12px;color:var(--gray-500)}
+.checkout-product-info .checkout-price{font-size:16px;font-weight:700;color:var(--pink-700);margin-top:6px}
+.checkout-field{margin-bottom:16px}
+.checkout-field label{display:block;font-size:12px;font-weight:600;color:var(--gray-600);margin-bottom:6px;text-transform:uppercase;letter-spacing:.05em}
+.checkout-field input,.checkout-field select,.checkout-field textarea{width:100%;padding:12px 16px;border:2px solid var(--pink-200);border-radius:10px;font-size:14px;font-family:'Inter',sans-serif;outline:none;transition:border-color .3s ease}
+.checkout-field input:focus,.checkout-field select:focus,.checkout-field textarea:focus{border-color:var(--pink-400)}
+.checkout-field textarea{resize:vertical;min-height:60px}
+.checkout-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.checkout-total{display:flex;justify-content:space-between;align-items:center;padding:16px 0;border-top:2px solid var(--pink-100);margin-top:8px;font-size:18px;font-weight:700;color:var(--pink-700)}
+.checkout-submit{width:100%;padding:16px;background:var(--pink-500);color:white;border:none;border-radius:14px;font-size:14px;font-weight:600;cursor:pointer;transition:all .3s ease;font-family:'Inter',sans-serif;text-transform:uppercase;letter-spacing:.05em;margin-top:16px}
+.checkout-submit:hover{background:var(--pink-600);transform:translateY(-2px);box-shadow:0 8px 25px rgba(212,88,142,.25)}
+.checkout-close{position:absolute;top:16px;right:16px;width:36px;height:36px;border-radius:50%;background:var(--pink-50);border:none;cursor:pointer;display:flex;align-items:center;justify-content:center;color:var(--gray-500);transition:all .3s ease}
+.checkout-close:hover{background:var(--pink-100);color:var(--pink-500)}
+.success-modal{position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:460;display:none;align-items:center;justify-content:center;padding:20px}
+.success-modal.active{display:flex}
+.success-box{background:white;border-radius:24px;padding:48px 40px;text-align:center;max-width:420px;width:100%;animation:popIn .4s cubic-bezier(.34,1.56,.64,1)}
+.success-icon{font-size:64px;margin-bottom:16px}
+.success-box h3{font-family:'Playfair Display',serif;font-size:24px;color:var(--dark);margin-bottom:8px}
+.success-box p{font-size:14px;color:var(--gray-500);margin-bottom:24px;line-height:1.6}
+.success-close-btn{padding:14px 32px;background:var(--pink-500);color:white;border:none;border-radius:12px;font-size:13px;font-weight:600;cursor:pointer;transition:all .3s ease;font-family:'Inter',sans-serif;text-transform:uppercase;letter-spacing:.05em}
+.success-close-btn:hover{background:var(--pink-600);transform:translateY(-1px)}
+.detail-page{min-height:100vh;background:var(--white)}
+.detail-hero{position:relative;height:50vh;min-height:380px;max-height:550px;overflow:hidden}
+.detail-hero-img{width:100%;height:100%;object-fit:cover}
+.detail-hero-overlay{position:absolute;inset:0;background:linear-gradient(135deg,rgba(26,26,46,.78) 0%,rgba(184,69,117,.6) 50%,rgba(232,122,173,.4) 100%);display:flex;align-items:center;justify-content:center}
+.detail-hero-content{text-align:center;color:white;padding:0 24px;max-width:800px}
+.detail-hero-content .section-tag{background:rgba(255,255,255,.15);color:white;margin-bottom:16px}
+.detail-hero-content h1{font-family:'Playfair Display',serif;font-size:clamp(32px,5vw,56px);font-weight:600;line-height:1.1;margin-bottom:16px;letter-spacing:-.02em}
+.detail-hero-content h1 em{font-style:italic;color:var(--pink-200)}
+.detail-hero-content p{font-size:17px;opacity:.88;line-height:1.7;max-width:600px;margin:0 auto}
+.detail-back-btn{position:absolute;top:24px;left:24px;display:inline-flex;align-items:center;gap:8px;padding:12px 24px;background:rgba(255,255,255,.15);backdrop-filter:blur(10px);color:white;border:1px solid rgba(255,255,255,.25);border-radius:50px;font-size:13px;font-weight:500;cursor:pointer;transition:all .3s ease;font-family:'Inter',sans-serif;z-index:10;text-transform:uppercase;letter-spacing:.05em}
+.detail-back-btn:hover{background:rgba(255,255,255,.25);transform:translateX(-4px)}
+.detail-container{max-width:1200px;margin:0 auto;padding:0 24px}
+.detail-story{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;padding:80px 0}
+.detail-story-img{width:100%;border-radius:24px;aspect-ratio:4/3;object-fit:cover;box-shadow:0 25px 60px rgba(212,88,142,.1)}
+.detail-story-content h2{font-family:'Playfair Display',serif;font-size:clamp(28px,3.5vw,40px);color:var(--dark);margin-bottom:20px;line-height:1.15}
+.detail-story-content p{font-size:15px;color:var(--gray-600);line-height:1.8;margin-bottom:16px}
+.detail-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;padding:60px 0;border-top:1px solid var(--pink-100);border-bottom:1px solid var(--pink-100)}
+.stat-card{text-align:center;padding:32px 16px;background:var(--pink-50);border-radius:20px;transition:transform .3s ease}
+.stat-card:hover{transform:translateY(-4px)}
+.stat-number{font-family:'Playfair Display',serif;font-size:42px;font-weight:600;color:var(--pink-600);line-height:1;margin-bottom:8px}
+.stat-label{font-size:13px;color:var(--gray-500);font-weight:500}.stat-desc{font-size:11px;color:var(--gray-400);margin-top:4px}
+.detail-process{padding:80px 0}
+.detail-process h2{font-family:'Playfair Display',serif;font-size:clamp(28px,3.5vw,40px);color:var(--dark);text-align:center;margin-bottom:16px}
+.detail-process>p{text-align:center;color:var(--gray-500);font-size:15px;max-width:550px;margin:0 auto 48px}
+.process-timeline{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;position:relative}
+.process-step{text-align:center;position:relative}
+.process-step::after{content:'';position:absolute;top:36px;right:-12px;width:calc(100% - 60px);height:2px;background:var(--pink-200)}
+.process-step:last-child::after{display:none}
+.process-icon{width:72px;height:72px;border-radius:50%;background:linear-gradient(135deg,var(--pink-500),var(--pink-300));color:white;display:flex;align-items:center;justify-content:center;font-size:28px;margin:0 auto 20px;position:relative;z-index:2;box-shadow:0 8px 30px rgba(212,88,142,.2)}
+.process-step-num{font-size:11px;font-weight:700;color:var(--pink-400);letter-spacing:.1em;text-transform:uppercase;margin-bottom:8px}
+.process-step h4{font-size:16px;font-weight:600;color:var(--dark);margin-bottom:8px}
+.process-step p{font-size:13px;color:var(--gray-500);line-height:1.6;max-width:220px;margin:0 auto}
+.detail-ingredients{padding:80px 0;background:var(--pink-50);margin:0 -24px;padding-left:24px;padding-right:24px}
+.detail-ingredients h2{font-family:'Playfair Display',serif;font-size:clamp(28px,3.5vw,40px);color:var(--dark);text-align:center;margin-bottom:16px}
+.detail-ingredients>p{text-align:center;color:var(--gray-500);font-size:15px;max-width:550px;margin:0 auto 48px}
+.ingredient-deep-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;max-width:1000px;margin:0 auto}
+.ingredient-deep-card{display:flex;gap:20px;background:white;padding:28px;border-radius:20px;border:1px solid var(--pink-100);transition:all .3s ease}
+.ingredient-deep-card:hover{transform:translateY(-4px);box-shadow:0 15px 40px rgba(212,88,142,.08);border-color:var(--pink-200)}
+.ingredient-deep-icon{width:60px;height:60px;border-radius:16px;background:var(--pink-50);display:flex;align-items:center;justify-content:center;font-size:28px;flex-shrink:0}
+.ingredient-deep-card h4{font-size:16px;font-weight:600;color:var(--dark);margin-bottom:4px}
+.ingredient-deep-card .badge-line{display:inline-block;padding:2px 8px;background:var(--pink-100);color:var(--pink-700);border-radius:4px;font-size:10px;font-weight:600;letter-spacing:.05em;margin-bottom:8px}
+.ingredient-deep-card p{font-size:13px;color:var(--gray-500);line-height:1.6}
+.detail-products{padding:80px 0}
+.detail-products h2{font-family:'Playfair Display',serif;font-size:clamp(28px,3.5vw,40px);color:var(--dark);text-align:center;margin-bottom:16px}
+.detail-products>p{text-align:center;color:var(--gray-500);font-size:15px;max-width:550px;margin:0 auto 48px}
+.detail-product-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.detail-product-card{background:white;border-radius:20px;overflow:hidden;border:1px solid var(--pink-100);transition:all .4s ease;cursor:pointer}
+.detail-product-card:hover{transform:translateY(-6px);box-shadow:0 15px 50px rgba(212,88,142,.1);border-color:var(--pink-200)}
+.detail-product-card img{width:100%;aspect-ratio:1;object-fit:cover;transition:transform .5s ease}
+.detail-product-card:hover img{transform:scale(1.05)}
+.detail-product-card-info{padding:20px}
+.detail-product-card-info h4{font-size:14px;font-weight:600;color:var(--gray-800);margin-bottom:4px}
+.detail-product-card-info p{font-size:12px;color:var(--gray-500);line-height:1.5;margin-bottom:12px}
+.detail-product-card-info .product-price{margin-bottom:12px}
+.detail-product-add-btn{width:100%;padding:12px;background:var(--pink-500);color:white;border:none;border-radius:12px;font-size:12px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;cursor:pointer;transition:background .3s ease;font-family:'Inter',sans-serif}
+.detail-product-add-btn:hover{background:var(--pink-600)}
+.detail-certs{padding:60px 0;border-top:1px solid var(--pink-100)}
+.cert-grid{display:flex;justify-content:center;gap:40px;flex-wrap:wrap}
+.cert-item{display:flex;align-items:center;gap:12px;padding:16px 24px;background:var(--pink-50);border-radius:16px}
+.cert-icon{width:44px;height:44px;border-radius:12px;background:white;display:flex;align-items:center;justify-content:center;font-size:22px;box-shadow:0 2px 8px rgba(0,0,0,.05)}
+.cert-item h4{font-size:13px;font-weight:600;color:var(--dark)}.cert-item p{font-size:11px;color:var(--gray-500)}
+.detail-cta{background:linear-gradient(135deg,var(--pink-700),var(--pink-500));padding:80px 24px;text-align:center;color:white;margin:0 -24px}
+.detail-cta h2{font-family:'Playfair Display',serif;font-size:clamp(28px,4vw,44px);margin-bottom:16px}
+.detail-cta p{font-size:16px;opacity:.88;max-width:500px;margin:0 auto 28px;line-height:1.7}
+.detail-cta-btn{display:inline-flex;align-items:center;gap:10px;padding:16px 36px;background:white;color:var(--pink-700);border:none;border-radius:50px;font-size:14px;font-weight:600;cursor:pointer;transition:all .3s ease;text-transform:uppercase;letter-spacing:.05em;font-family:'Inter',sans-serif}
+.detail-cta-btn:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(0,0,0,.15)}
+.popup-overlay{position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:300;display:none;align-items:center;justify-content:center;padding:20px}
+.popup-overlay.active{display:flex}
+.popup-box{background:white;border-radius:24px;overflow:hidden;max-width:500px;width:100%;position:relative;animation:popIn .4s cubic-bezier(.34,1.56,.64,1)}
+.popup-close{position:absolute;top:12px;right:12px;width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,.9);border:none;cursor:pointer;display:flex;align-items:center;justify-content:center;color:var(--gray-600);z-index:5;transition:all .3s ease;font-size:18px}
+.popup-close:hover{background:var(--pink-500);color:white}
+.popup-img{width:100%;height:250px;object-fit:cover}
+.popup-content{padding:32px;text-align:center}
+.popup-content h3{font-family:'Playfair Display',serif;font-size:24px;color:var(--dark);margin-bottom:8px}
+.popup-content p{color:var(--gray-500);font-size:14px;margin-bottom:20px}
+.popup-form{display:flex;gap:8px}
+.popup-form input{flex:1;padding:12px 16px;border:2px solid var(--pink-200);border-radius:10px;font-size:14px;font-family:'Inter',sans-serif;outline:none}
+.popup-form input:focus{border-color:var(--pink-400)}
+.popup-form button{padding:12px 24px;background:var(--pink-500);color:white;border:none;border-radius:10px;font-weight:600;cursor:pointer;transition:background .3s ease;font-family:'Inter',sans-serif;font-size:13px;text-transform:uppercase;letter-spacing:.05em}
+.popup-form button:hover{background:var(--pink-600)}
+.popup-skip{margin-top:12px;font-size:12px;color:var(--gray-400);cursor:pointer;border:none;background:none;font-family:'Inter',sans-serif}
+.popup-skip:hover{color:var(--pink-400)}
+.toast-container{position:fixed;bottom:24px;right:24px;z-index:400;display:flex;flex-direction:column;gap:8px}
+.toast{background:white;border-radius:12px;padding:14px 20px;box-shadow:0 10px 40px rgba(0,0,0,.12);display:flex;align-items:center;gap:12px;font-size:13px;font-weight:500;animation:slideInRight .4s ease,fadeOut .4s ease 2.6s forwards;border-left:4px solid var(--pink-400);max-width:320px}
+.toast-icon{color:var(--pink-500);font-size:18px}
+.back-to-top{position:fixed;bottom:24px;left:24px;width:48px;height:48px;border-radius:50%;background:var(--pink-500);color:white;border:none;cursor:pointer;display:flex;align-items:center;justify-content:center;font-size:20px;z-index:80;opacity:0;transform:translateY(20px);transition:all .3s ease;box-shadow:0 4px 20px rgba(212,88,142,.25)}
+.back-to-top.visible{opacity:1;transform:translateY(0)}.back-to-top:hover{background:var(--pink-600);transform:translateY(-2px)}
+.mobile-nav{position:fixed;top:0;right:-300px;width:300px;height:100%;background:white;z-index:150;padding:24px;transition:right .4s cubic-bezier(.25,.46,.45,.94);box-shadow:-10px 0 40px rgba(0,0,0,.1)}
+.mobile-nav.active{right:0}
+.mobile-nav-overlay{position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:140;display:none}
+.mobile-nav-overlay.active{display:block}
+.mobile-nav-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:32px;padding-bottom:16px;border-bottom:1px solid var(--pink-100)}
+.mobile-nav-close{background:none;border:none;cursor:pointer;font-size:24px;color:var(--gray-600)}
+.mobile-nav-links{list-style:none}.mobile-nav-links li{border-bottom:1px solid var(--pink-50)}
+.mobile-nav-links a{display:block;padding:14px 0;text-decoration:none;color:var(--gray-700);font-size:15px;font-weight:500;transition:color .3s ease;cursor:pointer}
+.mobile-nav-links a:hover{color:var(--pink-500)}
+/* Chat Widget */
+.chat-widget{position:fixed;bottom:24px;right:24px;z-index:350}
+.chat-toggle{width:60px;height:60px;border-radius:50%;background:linear-gradient(135deg,var(--pink-500),var(--pink-400));color:white;border:none;cursor:pointer;display:flex;align-items:center;justify-content:center;font-size:28px;box-shadow:0 8px 30px rgba(212,88,142,.35);transition:all .3s ease;z-index:2;position:relative}
+.chat-toggle:hover{transform:scale(1.1);box-shadow:0 12px 40px rgba(212,88,142,.45)}
+.chat-toggle .chat-notif{position:absolute;top:-2px;right:-2px;width:14px;height:14px;background:#ef4444;border-radius:50%;border:2px solid white}
+.chat-panel{position:absolute;bottom:70px;right:0;width:380px;max-height:520px;background:white;border-radius:20px;box-shadow:0 20px 60px rgba(0,0,0,.15);display:none;flex-direction:column;overflow:hidden;animation:popIn .3s ease}
+.chat-panel.active{display:flex}
+.chat-panel-header{background:linear-gradient(135deg,var(--pink-500),var(--pink-400));color:white;padding:20px;display:flex;align-items:center;gap:12px}
+.chat-panel-header h4{font-family:'Playfair Display',serif;font-size:16px}
+.chat-panel-header p{font-size:11px;opacity:.8}
+.chat-panel-close{margin-left:auto;background:rgba(255,255,255,.2);border:none;color:white;width:28px;height:28px;border-radius:50%;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:background .3s ease}
+.chat-panel-close:hover{background:rgba(255,255,255,.35)}
+.chat-messages{flex:1;padding:16px;overflow-y:auto;max-height:320px;display:flex;flex-direction:column;gap:12px}
+.chat-msg{max-width:85%;padding:10px 14px;border-radius:14px;font-size:13px;line-height:1.6}
+.chat-msg.bot{background:var(--pink-50);color:var(--gray-800);align-self:flex-start;border-bottom-left-radius:4px}
+.chat-msg.user{background:var(--pink-500);color:white;align-self:flex-end;border-bottom-right-radius:4px}
+.chat-input-row{display:flex;gap:8px;padding:12px 16px;border-top:1px solid var(--pink-100)}
+.chat-input-row input{flex:1;padding:10px 14px;border:2px solid var(--pink-200);border-radius:12px;font-size:13px;font-family:'Inter',sans-serif;outline:none}
+.chat-input-row input:focus{border-color:var(--pink-400)}
+.chat-send-btn{width:40px;height:40px;border-radius:12px;background:var(--pink-500);color:white;border:none;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:background .3s ease}
+.chat-send-btn:hover{background:var(--pink-600)}
+.chat-typing{font-size:12px;color:var(--gray-400);padding:4px 16px;font-style:italic}
+/* Order Tracker */
+.order-tracker-modal{position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:470;display:none;align-items:center;justify-content:center;padding:20px}
+.order-tracker-modal.active{display:flex}
+.order-tracker-box{background:white;border-radius:24px;padding:40px;max-width:500px;width:100%;animation:popIn .4s cubic-bezier(.34,1.56,.64,1);max-height:85vh;overflow-y:auto}
+.order-tracker-box h2{font-family:'Playfair Display',serif;font-size:24px;color:var(--dark);margin-bottom:8px}
+.order-tracker-box .tracker-subtitle{font-size:13px;color:var(--gray-500);margin-bottom:24px}
+.order-tracker-input{display:flex;gap:8px;margin-bottom:24px}
+.order-tracker-input input{flex:1;padding:12px 16px;border:2px solid var(--pink-200);border-radius:10px;font-size:14px;font-family:'Inter',sans-serif;outline:none}
+.order-tracker-input input:focus{border-color:var(--pink-400)}
+.order-tracker-input button{padding:12px 24px;background:var(--pink-500);color:white;border:none;border-radius:10px;font-weight:600;cursor:pointer;font-family:'Inter',sans-serif;font-size:13px;text-transform:uppercase;letter-spacing:.05em}
+.order-tracker-result{display:none}
+.tracker-status-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:20px}
+.tracker-status-step{text-align:center;padding:12px 8px;border-radius:12px;font-size:10px;font-weight:600;letter-spacing:.04em;text-transform:uppercase}
+.tracker-status-step.done{background:#dcfce7;color:#166534}
+.tracker-status-step.current{background:var(--pink-100);color:var(--pink-700);border:2px solid var(--pink-400)}
+.tracker-status-step.pending{background:var(--gray-100);color:var(--gray-400)}
+.tracker-close{position:absolute;top:16px;right:16px;width:36px;height:36px;border-radius:50%;background:var(--pink-50);border:none;cursor:pointer;display:flex;align-items:center;justify-content:center;color:var(--gray-500)}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+@keyframes slideDown{from{opacity:0;transform:translateY(-30px)}to{opacity:1;transform:translateY(0)}}
+@keyframes popIn{from{opacity:0;transform:scale(.8)}to{opacity:1;transform:scale(1)}}
+@keyframes slideInRight{from{opacity:0;transform:translateX(100px)}to{opacity:1;transform:translateX(0)}}
+@keyframes fadeOut{from{opacity:1}to{opacity:0}}
+.reveal{opacity:0;transform:translateY(30px);transition:all .8s cubic-bezier(.5,0,0,1)}
+.reveal.active{opacity:1;transform:translateY(0)}
+.delay-100{transition-delay:.1s}.delay-200{transition-delay:.2s}.delay-300{transition-delay:.3s}.delay-400{transition-delay:.4s}
+@media(max-width:1024px){.product-grid{grid-template-columns:repeat(3,1fr)}.footer-grid{grid-template-columns:repeat(3,1fr)}.testimonial-grid{grid-template-columns:repeat(2,1fr)}.insta-grid{grid-template-columns:repeat(4,1fr)}.detail-story{grid-template-columns:1fr;gap:32px}.detail-stats{grid-template-columns:repeat(2,1fr)}.process-timeline{grid-template-columns:repeat(2,1fr)}.process-step::after{display:none}.ingredient-deep-grid{grid-template-columns:1fr}.detail-product-grid{grid-template-columns:repeat(2,1fr)}.line-guide-grid{grid-template-columns:repeat(3,1fr)}.bundle-grid{grid-template-columns:repeat(2,1fr)}.pdp-main{grid-template-columns:1fr;gap:32px}.ulasan-grid{grid-template-columns:1fr}.ulasan-form-wrap{position:static}.detail-ulasan-grid{grid-template-columns:1fr}.chat-panel{width:320px}}
+@media(max-width:768px){.nav-links{display:none}.mobile-menu-btn{display:block}.product-grid{grid-template-columns:repeat(2,1fr);gap:12px}.benefits-grid{grid-template-columns:repeat(2,1fr)}.featured-banner{grid-template-columns:1fr}.ingredients-grid{grid-template-columns:1fr}.testimonial-grid{grid-template-columns:1fr}.insta-grid{grid-template-columns:repeat(3,1fr)}.footer-grid{grid-template-columns:1fr 1fr}.hero-slider{height:70vh;min-height:450px}.slide-content{padding:0 30px}.section{padding:60px 16px}.newsletter-form{flex-direction:column}.category-bar-inner{justify-content:flex-start}.detail-stats{grid-template-columns:repeat(2,1fr);gap:12px}.process-timeline{grid-template-columns:1fr;gap:32px}.detail-product-grid{grid-template-columns:1fr}.cert-grid{gap:16px}.cert-item{padding:12px 16px}.banner-content{padding:40px 24px}.line-guide-grid{grid-template-columns:repeat(2,1fr)}.line-tabs{gap:4px}.line-tab{padding:8px 12px;font-size:10px}.bundle-grid{grid-template-columns:1fr}.pdp-actions{flex-direction:column}.pdp-wish-btn{width:100%;height:48px}.filter-sort-bar{flex-direction:column;align-items:stretch}.filter-sort-bar .filter-group{flex-direction:column;align-items:stretch}.checkout-row{grid-template-columns:1fr}.ulasan-grid{grid-template-columns:1fr}.ulasan-form-wrap{position:static}.detail-ulasan-grid{grid-template-columns:1fr}.chat-panel{width:calc(100vw - 48px);right:-12px}}
+@media(max-width:480px){.product-grid{grid-template-columns:repeat(2,1fr);gap:10px}.product-info{padding:10px 12px 14px}.product-name{font-size:12px}.price-current{font-size:14px}.benefits-grid{grid-template-columns:1fr}.footer-grid{grid-template-columns:1fr}.footer-bottom{flex-direction:column;gap:12px;text-align:center}.detail-stats{grid-template-columns:1fr 1fr}.stat-number{font-size:32px}.ingredient-deep-card{flex-direction:column;text-align:center}.line-guide-grid{grid-template-columns:1fr}.pdp-benefits{grid-template-columns:1fr 1fr}.ulasan-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="page-transition-overlay" id="pageTransition"></div>
+
+<!-- ==================== MAIN PAGE ==================== -->
+<div class="page active" id="mainPage">
+
+<div class="announcement-bar">
+  🎉 FREE SHIPPING untuk pembelian di atas Rp250.000 <span class="divider">|</span> 💝 Diskon 15% untuk member baru <span class="divider">|</span> 🌿 100% Ingredients Alami
+</div>
+
+<header class="header" id="header">
+  <div class="nav-container">
+    <a class="logo" onclick="goHome()"><div><span class="logo-text">SKIN1004</span><span class="logo-sub">Madagascar Centella</span></div></a>
+    <nav><ul class="nav-links">
+      <li><a onclick="scrollToSection('bestsellers')">Best Seller</a></li>
+      <li><a onclick="scrollToSection('products')">Produk</a></li>
+      <li><a onclick="scrollToSection('bundles')">Bundle</a></li>
+      <li><a onclick="scrollToSection('lineguide')">Line Guide</a></li>
+      <li><a onclick="navigateToDetail()">Tentang</a></li>
+    </ul></nav>
+    <div class="nav-icons">
+      <button class="nav-icon" onclick="toggleSearch()"><span class="iconify" data-icon="mdi:magnify" data-width="22"></span></button>
+      <button class="nav-icon" onclick="showOrderTracker()"><span class="iconify" data-icon="mdi:package-variant-closed" data-width="20"></span></button>
+      <button class="nav-icon" onclick="handleAuthClick()"><span class="iconify" data-icon="mdi:account-outline" data-width="22"></span></button>
+      <button class="nav-icon" onclick="toggleCartPanel()"><span class="iconify" data-icon="mdi:shopping-outline" data-width="22"></span><span class="cart-count" id="cartCountMain">0</span></button>
+      <button class="mobile-menu-btn" onclick="toggleMobileNav()"><span class="iconify" data-icon="mdi:menu" data-width="26"></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="search-overlay" id="searchOverlay" onclick="closeSearchOutside(event)"><div class="search-box"><input type="text" placeholder="Cari produk SKIN1004..." autofocus id="searchInput" oninput="handleSearch(this.value)"></div></div>
+
+<div class="mobile-nav-overlay" id="mobileNavOverlay" onclick="toggleMobileNav()"></div>
+<div class="mobile-nav" id="mobileNav">
+  <div class="mobile-nav-header"><span class="logo-text" style="font-size:20px;">SKIN1004</span><button class="mobile-nav-close" onclick="toggleMobileNav()"><span class="iconify" data-icon="mdi:close"></span></button></div>
+  <ul class="mobile-nav-links">
+    <li><a onclick="scrollToSection('bestsellers');toggleMobileNav();">Best Seller</a></li>
+    <li><a onclick="scrollToSection('products');toggleMobileNav();">Semua Produk</a></li>
+    <li><a onclick="scrollToSection('bundles');toggleMobileNav();">Bundle Set</a></li>
+    <li><a onclick="scrollToSection('lineguide');toggleMobileNav();">Line Guide</a></li>
+    <li><a onclick="toggleMobileNav();navigateToDetail();">Tentang Kami</a></li>
+    <li><a onclick="toggleMobileNav();showOrderTracker();">Lacak Pesanan</a></li>
+  </ul>
+</div>
+
+<div class="hero-slider" id="heroSlider">
+  <div class="slider-track" id="sliderTrack">
+    <div class="slide"><img src="https://z-cdn-media.chatglm.cn/files/5571e179-6dcb-4ae0-9877-e02a5adcd367.jpg?auth_key=1878573537-af2153abc7ed44d285fbe328f6e7f487-0-7552eeaca2822531d9c452466fd2652c" alt="SKIN1004 Centella" class="slide-bg"><div class="slide-overlay pink-overlay"><div class="slide-content"><span class="slide-tag white">New Arrival</span><h1 class="slide-title white">Madagascar<br><em>Centella</em> Series</h1><p class="slide-desc white">Rahasia kulit tenang dari alam Madagascar. Formulasi dengan 100% Centella Asiatica murni untuk menenangkan dan meregenerasi kulit.</p><a onclick="scrollToSection('products')" class="slide-btn white">Belanja Sekarang <span class="iconify" data-icon="mdi:arrow-right"></span></a></div></div></div>
+    <div class="slide"><img src="https://z-cdn-media.chatglm.cn/files/5530d51a-ea8f-4b85-b9ed-ec5b88967bce.jpg?auth_key=1878573537-2ddb11ab9a0c432984a717f11478706f-0-58b62868eb40aaa054feea1ae9b4113a" alt="Serums Guide" class="slide-bg"><div class="slide-overlay light-overlay"><div class="slide-content"><span class="slide-tag pink">Best Seller</span><h1 class="slide-title dark">Find Your<br>Perfect Serum</h1><p class="slide-desc dark">6 varian serum untuk setiap jenis kulit. Temukan match-mu!</p><a onclick="scrollToSection('lineguide')" class="slide-btn pink">Lihat Guide <span class="iconify" data-icon="mdi:arrow-right"></span></a></div></div></div>
+    <div class="slide"><img src="https://z-cdn-media.chatglm.cn/files/44de1a4a-2ab8-4d38-8332-27bc5e58dded.jpg?auth_key=1878573537-d6016c2b0e55410d9f2201504ec86f85-0-6fdcb7eb43e0d23d43ca17ba4fe61093" alt="Lines" class="slide-bg"><div class="slide-overlay dark-overlay"><div class="slide-content"><span class="slide-tag white">6 Liners</span><h1 class="slide-title white">Which Line<br>Is <em>Right</em> for You?</h1><p class="slide-desc white">Centella, Poremizing, Hyalu-Cica, Tone Brightening, Probio-Cica, atau Tea-Trica?</p><a onclick="scrollToSection('lineguide')" class="slide-btn white">Explore Lines <span class="iconify" data-icon="mdi:arrow-right"></span></a></div></div></div>
+  </div>
+  <div class="slider-arrows"><button class="slider-arrow" onclick="prevSlide()"><span class="iconify" data-icon="mdi:chevron-left" data-width="24"></span></button><button class="slider-arrow" onclick="nextSlide()"><span class="iconify" data-icon="mdi:chevron-right" data-width="24"></span></button></div>
+  <div class="slider-dots" id="sliderDots"></div>
+</div>
+
+<div class="category-bar"><div class="category-bar-inner">
+  <a href="#" class="cat-item" onclick="event.preventDefault();filterLine('centella')"><div class="cat-icon centella">🍊</div><span class="cat-label">Centella</span></a>
+  <a href="#" class="cat-item" onclick="event.preventDefault();filterLine('poremizing')"><div class="cat-icon poremizing">🌸</div><span class="cat-label">Poremizing</span></a>
+  <a href="#" class="cat-item" onclick="event.preventDefault();filterLine('hyalucica')"><div class="cat-icon hyalucica">💧</div><span class="cat-label">Hyalu-Cica</span></a>
+  <a href="#" class="cat-item" onclick="event.preventDefault();filterLine('brightening')"><div class="cat-icon brightening">✨</div><span class="cat-label">Brightening</span></a>
+  <a href="#" class="cat-item" onclick="event.preventDefault();filterLine('probiocica')"><div class="cat-icon probiocica">🛡️</div><span class="cat-label">Probio-Cica</span></a>
+  <a href="#" class="cat-item" onclick="event.preventDefault();filterLine('teatrica')"><div class="cat-icon teatrica">🍵</div><span class="cat-label">Tea-Trica</span></a>
+  <a href="#" class="cat-item" onclick="event.preventDefault();filterLine('all')"><div class="cat-icon sunscreen">☀️</div><span class="cat-label">Sunscreen</span></a>
+  <a href="#" class="cat-item" onclick="event.preventDefault();scrollToSection('bundles')"><div class="cat-icon sets">🎁</div><span class="cat-label">Set & Bundle</span></a>
+</div></div>
+
+<div class="benefits-bar"><div class="benefits-grid">
+  <div class="benefit-item reveal"><div class="benefit-icon"><span class="iconify" data-icon="mdi:truck-delivery-outline"></span></div><div class="benefit-text"><h4>Gratis Ongkir</h4><p>Pesanan di atas Rp250.000</p></div></div>
+  <div class="benefit-item reveal delay-100"><div class="benefit-icon"><span class="iconify" data-icon="mdi:leaf"></span></div><div class="benefit-text"><h4>100% Alami</h4><p>Bahan dari Madagascar</p></div></div>
+  <div class="benefit-item reveal delay-200"><div class="benefit-icon"><span class="iconify" data-icon="mdi:shield-check-outline"></span></div><div class="benefit-text"><h4>Original Garansi</h4><p>Produk 100% autentik</p></div></div>
+  <div class="benefit-item reveal delay-300"><div class="benefit-icon"><span class="iconify" data-icon="mdi:cash-refund"></span></div><div class="benefit-text"><h4>Garansi Retur</h4><p>30 hari pengembalian</p></div></div>
+</div></div>
+
+<div class="section" id="bestsellers">
+  <div class="section-header reveal"><span class="section-tag">🔥 Best Seller</span><h2 class="section-title">Produk Terfavorit</h2><p class="section-subtitle">Dipilih dan dicintai oleh ribuan kulit Indonesia</p></div>
+  <div class="product-grid" id="bestsellerGrid"></div>
+</div>
+
+<div class="featured-banner reveal" id="about">
+  <img src="https://z-cdn-media.chatglm.cn/files/5571e179-6dcb-4ae0-9877-e02a5adcd367.jpg?auth_key=1878573537-af2153abc7ed44d285fbe328f6e7f487-0-7552eeaca2822531d9c452466fd2652c" alt="SKIN1004" class="banner-image">
+  <div class="banner-content"><span class="section-tag">🌿 Dari Madagascar</span><h2>Keajaiban Centella Asiatica Murni</h2><p>SKIN1004 menggunakan Centella Asiatica yang dipanen langsung dari pedalaman Madagascar. Setiap tetes mengandung khasiat alami yang menenangkan kulit sensitif, mengurangi kemerahan, dan mempercepat regenerasi sel.</p><button class="banner-btn" onclick="navigateToDetail()">Pelajari Lebih Lanjut <span class="iconify" data-icon="mdi:arrow-right"></span></button></div>
+</div>
+
+<div class="line-guide" id="lineguide">
+  <div class="section-header reveal"><span class="section-tag">🎯 Line Guide</span><h2 class="section-title">Lini Mana yang Tepat untuk Kulitmu?</h2><p class="section-subtitle">6 lini produk untuk 6 kebutuhan kulit berbeda — temukan match-mu!</p></div>
+  <div class="line-guide-grid reveal">
+    <div class="line-guide-card centella" onclick="filterLine('centella')"><div class="line-color-dot centella">🍊</div><h4>Centella Line</h4><p class="line-target">Kulit sensitif, rentan jerawat, kemerahan</p><span class="line-products-count">8 Produk</span></div>
+    <div class="line-guide-card poremizing" onclick="filterLine('poremizing')"><div class="line-color-dot poremizing">🌸</div><h4>Poremizing Line</h4><p class="line-target">Kulit berminyak, pori-pori besar</p><span class="line-products-count">5 Produk</span></div>
+    <div class="line-guide-card hyalucica" onclick="filterLine('hyalucica')"><div class="line-color-dot hyalucica">💧</div><h4>Hyalu-Cica Line</h4><p class="line-target">Kulit normal, kering, kusam</p><span class="line-products-count">5 Produk</span></div>
+    <div class="line-guide-card brightening" onclick="filterLine('brightening')"><div class="line-color-dot brightening">✨</div><h4>Tone Brightening Line</h4><p class="line-target">Flek hitam, bekas jerawat</p><span class="line-products-count">4 Produk</span></div>
+    <div class="line-guide-card probiocica" onclick="filterLine('probiocica')"><div class="line-color-dot probiocica">🛡️</div><h4>Probio-Cica Line</h4><p class="line-target">Skin barrier rusak, sensitif</p><span class="line-products-count">4 Produk</span></div>
+    <div class="line-guide-card teatrica" onclick="filterLine('teatrica')"><div class="line-color-dot teatrica">🍵</div><h4>Tea-Trica Line</h4><p class="line-target">Jerawat aktif, kulit berminyak</p><span class="line-products-count">5 Produk</span></div>
+  </div>
+  <div class="line-guide-banner reveal"><img src="https://z-cdn-media.chatglm.cn/files/44de1a4a-2ab8-4d38-8332-27bc5e58dded.jpg?auth_key=1878573537-d6016c2b0e55410d9f2201504ec86f85-0-6fdcb7eb43e0d23d43ca17ba4fe61093" alt="Line Guide"></div>
+</div>
+
+<div class="section" id="products">
+  <div class="section-header reveal"><span class="section-tag">💜 Semua Produk</span><h2 class="section-title">Koleksi Lengkap SKIN1004</h2><p class="section-subtitle">Temukan rangkaian skincare yang tepat untuk kulitmu</p></div>
+  <div class="line-tabs reveal">
+    <button class="line-tab active all-tab" onclick="filterLine('all')">Semua</button>
+    <button class="line-tab centella" onclick="filterLine('centella')">🍊 Centella</button>
+    <button class="line-tab poremizing" onclick="filterLine('poremizing')">🌸 Poremizing</button>
+    <button class="line-tab hyalucica" onclick="filterLine('hyalucica')">💧 Hyalu-Cica</button>
+    <button class="line-tab brightening" onclick="filterLine('brightening')">✨ Brightening</button>
+    <button class="line-tab probiocica" onclick="filterLine('probiocica')">🛡️ Probio-Cica</button>
+    <button class="line-tab teatrica" onclick="filterLine('teatrica')">🍵 Tea-Trica</button>
+  </div>
+  <div class="filter-sort-bar reveal" id="filterSortBar">
+    <div class="filter-group"><label>💰 Harga Maks</label><input type="number" id="filterMaxPrice" placeholder="Rp500.000" min="0" oninput="applyFilters()"></div>
+    <div class="filter-group"><label>⭐ Rating Min</label><select id="filterMinRating" onchange="applyFilters()"><option value="0">Semua Rating</option><option value="4.5">4.5+</option><option value="4.6">4.6+</option><option value="4.7">4.7+</option><option value="4.8">4.8+</option></select></div>
+    <div class="filter-group"><label>📊 Urutkan</label><select id="sortSelect" onchange="applyFilters()"><option value="default">Default</option><option value="price-low">Harga: Rendah → Tinggi</option><option value="price-high">Harga: Tinggi → Rendah</option><option value="rating">Rating Tertinggi</option><option value="reviews">Paling Banyak Direview</option><option value="name-az">Nama: A → Z</option></select></div>
+  </div>
+  <div class="active-filters" id="activeFilters"></div>
+  <div class="product-grid" id="allProductGrid"></div>
+</div>
+
+<div class="bundle-section" id="bundles">
+  <div class="section-header reveal"><span class="section-tag">🎁 Bundle Set</span><h2 class="section-title">Paket Hemat Spesial</h2><p class="section-subtitle">Rangkaian lengkap dengan harga lebih hemat — simpan hingga 25%!</p></div>
+  <div class="bundle-grid reveal" id="bundleGrid"></div>
+</div>
+
+<div class="section section-bg section-full" id="ingredients" style="padding-left:24px;padding-right:24px;">
+  <div class="section" style="padding-left:0;padding-right:0;">
+    <div class="section-header reveal"><span class="section-tag">🌱 Bahan Utama</span><h2 class="section-title">Kekuatan dari Alam</h2><p class="section-subtitle">Bahan-bahan premium yang menjadi kunci efektivitas produk kami</p></div>
+    <div class="ingredients-grid">
+      <div class="ingredient-card reveal"><img src="https://picsum.photos/seed/green-centella-leaf/600/400.jpg" alt="Centella" class="ingredient-img"><div class="ingredient-content"><h3>Centella Asiatica</h3><p>Dari pedalaman Madagascar, dipanen segar dan diekstrak murni. Kaya akan Madecassoside untuk menenangkan dan memperbaiki kulit.</p><a class="ingredient-link" onclick="navigateToDetail()">Lihat produk <span class="iconify" data-icon="mdi:arrow-right"></span></a></div></div>
+      <div class="ingredient-card reveal delay-100"><img src="https://picsum.photos/seed/tea-tree-green/600/400.jpg" alt="Tea Tree" class="ingredient-img"><div class="ingredient-content"><h3>Tea Tree Leaf</h3><p>Anti-bakteri alami yang efektif melawan jerawat dan mengontrol produksi sebum berlebih.</p><a class="ingredient-link" onclick="navigateToDetail()">Lihat produk <span class="iconify" data-icon="mdi:arrow-right"></span></a></div></div>
+      <div class="ingredient-card reveal delay-200"><img src="https://picsum.photos/seed/hyaluronic-drops/600/400.jpg" alt="HA" class="ingredient-img"><div class="ingredient-content"><h3>Hyaluronic Acid</h3><p>7 jenis Hyaluronic Acid berbeda ukuran molekul untuk hidrasi maksimal hingga lapisan terdalam.</p><a class="ingredient-link" onclick="navigateToDetail()">Lihat produk <span class="iconify" data-icon="mdi:arrow-right"></span></a></div></div>
+    </div>
+  </div>
+</div>
+
+<div class="testimonial-section" id="reviews">
+  <div class="section-header reveal" style="margin-bottom:48px;"><span class="section-tag" style="background:rgba(255,255,255,.15);color:white;">⭐ Review</span><h2 class="section-title" style="color:white;">Apa Kata Mereka?</h2><p class="section-subtitle" style="color:rgba(255,255,255,.7);">Testimoni nyata dari pengguna SKIN1004 Indonesia</p></div>
+  <div class="testimonial-grid">
+    <div class="testimonial-card reveal"><div class="testimonial-stars">★★★★★</div><p class="testimonial-text">"Centella Ampoule ini holy grail! Kemerahan berkurang drastis cuma 2 minggu. Kulitku yang sensitif jadi jauh lebih tenang."</p><div class="testimonial-author"><img src="https://picsum.photos/seed/girl-selfie1/80/80.jpg" alt="" class="testimonial-avatar"><div><div class="testimonial-name">Anissa R.</div><div class="testimonial-skin">Kulit Sensitif</div></div></div></div>
+    <div class="testimonial-card reveal delay-100"><div class="testimonial-stars">★★★★★</div><p class="testimonial-text">"Tea-Trica B5 Cream ini game changer! Jerawat kering lebih cepat, skin barrier ku juga jadi lebih kuat. Repurchase terus!"</p><div class="testimonial-author"><img src="https://picsum.photos/seed/girl-selfie2/80/80.jpg" alt="" class="testimonial-avatar"><div><div class="testimonial-name">Dinda M.</div><div class="testimonial-skin">Kulit Berminyak</div></div></div></div>
+    <div class="testimonial-card reveal delay-200"><div class="testimonial-stars">★★★★★</div><p class="testimonial-text">"Probio-Cica Ampoule memperbaiki skin barrier-ku yang rusak karena over-exfoliation. Sekarang kulitku jauh lebih kuat!"</p><div class="testimonial-author"><img src="https://picsum.photos/seed/girl-selfie3/80/80.jpg" alt="" class="testimonial-avatar"><div><div class="testimonial-name">Putri A.</div><div class="testimonial-skin">Skin Barrier Rusak</div></div></div></div>
+  </div>
+</div>
+
+<div class="section"><div class="section-header reveal"><span class="section-tag">📸 @SKIN1004_ID</span><h2 class="section-title">Follow Kami di Instagram</h2></div><div class="insta-grid reveal"><div class="insta-item"><img src="https://picsum.photos/seed/skincare-flat1/400/400.jpg" alt=""><div class="insta-overlay"><span class="iconify" data-icon="mdi:instagram"></span></div></div><div class="insta-item"><img src="https://picsum.photos/seed/skincare-flat2/400/400.jpg" alt=""><div class="insta-overlay"><span class="iconify" data-icon="mdi:instagram"></span></div></div><div class="insta-item"><img src="https://picsum.photos/seed/skincare-flat3/400/400.jpg" alt=""><div class="insta-overlay"><span class="iconify" data-icon="mdi:instagram"></span></div></div><div class="insta-item"><img src="https://picsum.photos/seed/skincare-flat4/400/400.jpg" alt=""><div class="insta-overlay"><span class="iconify" data-icon="mdi:instagram"></span></div></div><div class="insta-item"><img src="https://picsum.photos/seed/skincare-flat5/400/400.jpg" alt=""><div class="insta-overlay"><span class="iconify" data-icon="mdi:instagram"></span></div></div><div class="insta-item"><img src="https://picsum.photos/seed/skincare-flat6/400/400.jpg" alt=""><div class="insta-overlay"><span class="iconify" data-icon="mdi:instagram"></span></div></div></div></div>
+
+<div class="newsletter-section"><div class="reveal"><span class="section-tag">💌 Newsletter</span><h2 class="section-title">Dapatkan Info & Promo Eksklusif</h2><p class="section-subtitle">Daftar sekarang dan dapatkan diskon 15% untuk pembelian pertamamu</p><div class="newsletter-form"><input type="email" placeholder="Masukkan email kamu..." id="newsletterEmail"><button onclick="subscribeNewsletter()">Daftar</button></div></div></div>
+
+<footer class="footer"><div class="footer-grid">
+  <div class="footer-brand"><span class="logo-text">SKIN1004</span><p>100% bahan alami dari Madagascar untuk kulit yang sehat dan tenang.</p><div class="footer-social"><a href="#"><span class="iconify" data-icon="mdi:instagram"></span></a><a href="#"><span class="iconify" data-icon="mdi:facebook"></span></a><a href="#"><span class="iconify" data-icon="mdi:twitter"></span></a><a href="#"><span class="iconify" data-icon="mdi:youtube"></span></a><a href="#"><span class="iconify" data-icon="mdi:tiktok"></span></a></div></div>
+  <div class="footer-col"><h4>Produk</h4><a onclick="filterLine('centella')">🍊 Centella</a><a onclick="filterLine('poremizing')">🌸 Poremizing</a><a onclick="filterLine('hyalucica')">💧 Hyalu-Cica</a><a onclick="filterLine('brightening')">✨ Brightening</a><a onclick="filterLine('probiocica')">🛡️ Probio-Cica</a><a onclick="filterLine('teatrica')">🍵 Tea-Trica</a></div>
+  <div class="footer-col"><h4>Bantuan</h4><a href="#">FAQ</a><a href="#">Pengiriman</a><a href="#">Pengembalian</a><a onclick="showOrderTracker()">Lacak Pesanan</a></div>
+  <div class="footer-col"><h4>Perusahaan</h4><a onclick="navigateToDetail()">Tentang Kami</a><a onclick="navigateToDetail()">Bahan & Formulasi</a><a href="#">Hubungi Kami</a></div>
+  <div class="footer-col"><h4>Kontak</h4><a href="#">hello@skin1004.id</a><a href="#">+62 812-3456-7890</a><a onclick="toggleChatPanel()">Live Chat</a></div>
+</div><div class="footer-bottom"><span>© 2025 SKIN1004 Indonesia. All rights reserved.</span><div class="footer-payments"><span class="iconify" data-icon="mdi:credit-card-outline"></span><span class="iconify" data-icon="mdi:bank-outline"></span><span class="iconify" data-icon="mdi:wallet-outline"></span></div></div></footer>
+</div>
+
+<!-- ==================== PDP PAGE ==================== -->
+<div class="page" id="pdpPage">
+  <div class="pdp-top"><button class="pdp-back-btn" onclick="goHome()"><span class="iconify" data-icon="mdi:arrow-left" data-width="16"></span> Kembali</button></div>
+  <div class="pdp-main">
+    <div class="pdp-gallery">
+      <div class="pdp-main-img-wrap" onclick="openLightbox()"><img id="pdpMainImg" src="" alt="" class="pdp-main-img"><div class="pdp-zoom-hint"><span class="iconify" data-icon="mdi:magnify-plus" data-width="14"></span> Klik untuk zoom</div></div>
+      <div class="pdp-thumbnails" id="pdpThumbnails"></div>
+    </div>
+    <div class="pdp-info" id="pdpInfo"></div>
+  </div>
+  <div class="ulasan-section" id="pdpUlasan"></div>
+</div>
+
+<!-- ==================== DETAIL PAGE (About) ==================== -->
+<div class="page" id="detailPage">
+<div class="detail-hero"><img src="https://z-cdn-media.chatglm.cn/files/5571e179-6dcb-4ae0-9877-e02a5adcd367.jpg?auth_key=1878573537-af2153abc7ed44d285fbe328f6e7f487-0-7552eeaca2822531d9c452466fd2652c" alt="" class="detail-hero-img"><div class="detail-hero-overlay"><div class="detail-hero-content"><span class="section-tag">🌿 Sejak 2013</span><h1>Keajaiban <em>Centella</em><br>dari Madagascar</h1><p>Mengenal lebih dalam perjalanan SKIN1004 — dari hutan hujan Madagascar hingga menjadi skincare terpercaya jutaan orang.</p></div></div><button class="detail-back-btn" onclick="goHome()"><span class="iconify" data-icon="mdi:arrow-left" data-width="18"></span> Kembali</button></div>
+<div class="detail-container"><div class="detail-story"><img src="https://picsum.photos/seed/centella-farm-madagascar/800/600.jpg" alt="" class="detail-story-img reveal"><div class="detail-story-content reveal delay-100"><span class="section-tag">🍃 Cerita Kami</span><h2>Dari Alam,<br>Untuk Kulitmu</h2><p>SKIN1004 lahir dari keyakinan: kulit terbaik tercipta dari bahan terbaik alam.</p><p>Kami menemukan Centella Asiatica tumbuh alami di tanah vulkanik Madagascar — menghasilkan tanaman dengan kandungan aktif jauh lebih tinggi.</p><p>Tidak ada bahan berbahaya, tidak ada pengujian pada hewan, dan selalu mengutamakan efektivitas nyata.</p></div></div></div>
+<div class="detail-container"><div class="detail-stats reveal"><div class="stat-card"><div class="stat-number">100%</div><div class="stat-label">Centella Asiatica</div><div class="stat-desc">Ekstrak murni dari Madagascar</div></div><div class="stat-card"><div class="stat-number">6</div><div class="stat-label">Lini Produk</div><div class="stat-desc">Untuk setiap kebutuhan</div></div><div class="stat-card"><div class="stat-number">31+</div><div class="stat-label">Produk</div><div class="stat-desc">Koleksi lengkap</div></div><div class="stat-card"><div class="stat-number">0</div><div class="stat-label">Bahan Berbahaya</div><div class="stat-desc">Paraben, Sulfate, Artificial</div></div></div></div>
+<div class="detail-container"><div class="detail-process"><h2 class="reveal">Dari Tanah ke Wajahmu</h2><p class="reveal">Proses panjang yang memastikan setiap tetes mengandung khasiat alami terbaik</p><div class="process-timeline reveal"><div class="process-step"><div class="process-icon">🌱</div><div class="process-step-num">Langkah 01</div><h4>Panen Segar</h4><p>Centella dipanen dari ladang organik di Madagascar.</p></div><div class="process-step"><div class="process-icon">🔬</div><div class="process-step-num">Langkah 02</div><h4>Ekstraksi Murni</h4><p>Metode bertekanan rendah menjaga kandungan aktif utuh.</p></div><div class="process-step"><div class="process-icon">🧪</div><div class="process-step-num">Langkah 03</div><h4>Formulasi Ilmiah</h4><p>Dikombinasikan di lab Korea dengan standar KFDA ketat.</p></div><div class="process-step"><div class="process-icon">✅</div><div class="process-step-num">Langkah 04</div><h4>Uji Klinis</h4><p>Setiap produk melewati uji iritasi dan efektivitas.</p></div></div></div></div>
+<div style="background:linear-gradient(135deg,var(--pink-700),var(--pink-500),var(--pink-400));margin:0 -24px;padding:80px 24px;">
+  <div class="detail-ulasan-section">
+    <div class="section-header reveal" style="margin-bottom:40px;"><span class="section-tag" style="background:rgba(255,255,255,.15);color:white;">💬 Ulasan Pengguna</span><h2 class="section-title" style="color:white;">Semua Ulasan dari Produk Kami</h2><p class="section-subtitle" style="color:rgba(255,255,255,.7);">Ulasan yang ditambahkan di halaman produk akan muncul di sini</p></div>
+    <div class="detail-ulasan-grid" id="detailUlasanGrid"></div>
+  </div>
+</div>
+<div class="detail-ingredients"><div class="detail-container"><h2 class="reveal">Bahan Aktif Utama</h2><p class="reveal">Kenali komponen kunci yang membuat produk SKIN1004 begitu efektif</p><div class="ingredient-deep-grid"><div class="ingredient-deep-card reveal"><div class="ingredient-deep-icon">🌿</div><div><h4>Madecassoside</h4><span class="badge-line">Anti-Inflamasi</span><p>Menenangkan kulit iritasi, mengurangi kemerahan, mempercepat penyembuhan.</p></div></div><div class="ingredient-deep-card reveal delay-100"><div class="ingredient-deep-icon">🧬</div><div><h4>Asiaticoside</h4><span class="badge-line">Regenerasi</span><p>Merangsang kolagen dan elastin, memperbaiki kerusakan kulit.</p></div></div><div class="ingredient-deep-card reveal delay-200"><div class="ingredient-deep-icon">💧</div><div><h4>7-Hyaluronic Complex</h4><span class="badge-line">Hidrasi</span><p>7 jenis HA berbeda ukuran molekul untuk hidrasi tahan lama.</p></div></div><div class="ingredient-deep-card reveal delay-300"><div class="ingredient-deep-icon">🦠</div><div><h4>Probiotics & Ceramide</h4><span class="badge-line">Barrier Repair</span><p>Menguatkan microbiome kulit dan memperbaiki skin barrier yang rusak.</p></div></div><div class="ingredient-deep-card reveal"><div class="ingredient-deep-icon">🍵</div><div><h4>Tea Tree + BHA</h4><span class="badge-line">Anti-Acne</span><p>Anti-bakteri alami melawan jerawat, BHA membersihkan pori.</p></div></div><div class="ingredient-deep-card reveal delay-100"><div class="ingredient-deep-icon">🛡️</div><div><h4>Glutathione + Niacinamide</h4><span class="badge-line">Brightening</span><p>Melindungi dari radikal bebas, mencerahkan flek hitam.</p></div></div></div></div></div>
+<div class="detail-container"><div class="detail-products"><h2 class="reveal">Rangkaian Produk Kami</h2><p class="reveal">Temukan produk yang tepat untuk kebutuhan kulitmu</p><div class="detail-product-grid" id="detailProductGrid"></div></div></div>
+<div class="detail-container"><div class="detail-certs reveal"><div class="section-header" style="margin-bottom:32px;"><span class="section-tag">🏆 Sertifikasi</span><h2 class="section-title">Jaminan Kualitas</h2></div><div class="cert-grid"><div class="cert-item"><div class="cert-icon">🐰</div><div><h4>Cruelty-Free</h4><p>Tidak diuji pada hewan</p></div></div><div class="cert-item"><div class="cert-icon">🌿</div><div><h4>Vegan Friendly</h4><p>Tanpa bahan dari hewan</p></div></div><div class="cert-item"><div class="cert-icon">🧪</div><div><h4>Dermatologically Tested</h4><p>Aman untuk kulit sensitif</p></div></div><div class="cert-item"><div class="cert-icon">🇰🇷</div><div><h4>KFDA Approved</h4><p>Standar Korea Food & Drug</p></div></div></div></div></div>
+<div class="detail-cta"><h2>Siap Merasakan Khasiatnya?</h2><p>Jelajahi koleksi lengkap SKIN1004 dan temukan produk yang tepat untuk kulitmu!</p><button class="detail-cta-btn" onclick="goHome()">Belanja Sekarang <span class="iconify" data-icon="mdi:arrow-right" data-width="18"></span></button></div>
+<footer class="footer"><div class="footer-grid"><div class="footer-brand"><span class="logo-text">SKIN1004</span><p>100% bahan alami dari Madagascar.</p><div class="footer-social"><a href="#"><span class="iconify" data-icon="mdi:instagram"></span></a><a href="#"><span class="iconify" data-icon="mdi:facebook"></span></a><a href="#"><span class="iconify" data-icon="mdi:youtube"></span></a><a href="#"><span class="iconify" data-icon="mdi:tiktok"></span></a></div></div><div class="footer-col"><h4>Produk</h4><a onclick="goHome()">Centella Line</a><a onclick="goHome()">Tea-Trica Line</a><a onclick="goHome()">Hyalu-Cica Line</a><a onclick="goHome()">Probio-Cica Line</a></div><div class="footer-col"><h4>Bantuan</h4><a href="#">FAQ</a><a href="#">Pengiriman</a><a href="#">Pengembalian</a></div><div class="footer-col"><h4>Perusahaan</h4><a onclick="navigateToDetail()">Tentang Kami</a><a href="#">Hubungi Kami</a></div><div class="footer-col"><h4>Kontak</h4><a href="#">hello@skin1004.id</a><a href="#">+62 812-3456-7890</a></div></div><div class="footer-bottom"><span>© 2025 SKIN1004 Indonesia. All rights reserved.</span><div class="footer-payments"><span class="iconify" data-icon="mdi:credit-card-outline"></span><span class="iconify" data-icon="mdi:bank-outline"></span><span class="iconify" data-icon="mdi:wallet-outline"></span></div></div></footer>
+</div>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox">
+  <button class="lightbox-close" onclick="closeLightbox()"><span class="iconify" data-icon="mdi:close" data-width="24"></span></button>
+  <img id="lightboxImg" src="" alt="" class="lightbox-img" onclick="toggleLightboxZoom()">
+  <div class="lightbox-nav"><button class="lightbox-arrow" onclick="lightboxPrev()"><span class="iconify" data-icon="mdi:chevron-left" data-width="24"></span></button><button class="lightbox-arrow" onclick="lightboxNext()"><span class="iconify" data-icon="mdi:chevron-right" data-width="24"></span></button></div>
+  <div class="lightbox-counter" id="lightboxCounter"></div>
+</div>
+
+<!-- CHECKOUT MODAL -->
+<div class="checkout-modal" id="checkoutModal">
+  <div class="checkout-box">
+    <button class="checkout-close" onclick="closeCheckout()"><span class="iconify" data-icon="mdi:close" data-width="20"></span></button>
+    <h2>🛒 Quick Checkout</h2>
+    <p class="checkout-subtitle">Selesaikan pesananmu dengan cepat</p>
+    <div id="checkoutContent"></div>
+  </div>
+</div>
+
+<!-- SUCCESS MODAL -->
+<div class="success-modal" id="successModal">
+  <div class="success-box">
+    <div class="success-icon">🎉</div>
+    <h3>Pesanan Berhasil!</h3>
+    <p id="successMsg">Terima kasih!</p>
+    <button class="success-close-btn" onclick="closeSuccess()">Lanjut Belanja</button>
+  </div>
+</div>
+
+<!-- ORDER TRACKER MODAL -->
+<div class="order-tracker-modal" id="orderTrackerModal" onclick="if(event.target===this)closeOrderTracker()">
+  <div class="order-tracker-box" style="position:relative;">
+    <button class="tracker-close" onclick="closeOrderTracker()"><span class="iconify" data-icon="mdi:close" data-width="18"></span></button>
+    <h2>📦 Lacak Pesanan</h2>
+    <p class="tracker-subtitle">Masukkan nomor pesanan untuk melihat status</p>
+    <div class="order-tracker-input">
+      <input type="text" id="orderNumberInput" placeholder="ORD-xxxxxx-xxxxxx">
+      <button onclick="trackOrder()">Lacak</button>
+    </div>
+    <div class="order-tracker-result" id="orderTrackerResult"></div>
+  </div>
+</div>
+
+<!-- CHAT WIDGET -->
+<div class="chat-widget" id="chatWidget">
+  <div class="chat-panel" id="chatPanel">
+    <div class="chat-panel-header">
+      <div><h4>SKIN1004 Assistant</h4><p>Butuh bantuan pilih produk? Tanya aku! 💕</p></div>
+      <button class="chat-panel-close" onclick="toggleChatPanel()"><span class="iconify" data-icon="mdi:close" data-width="16"></span></button>
+    </div>
+    <div class="chat-messages" id="chatMessages">
+      <div class="chat-msg bot">Hai! 👋 Aku SKIN1004 Assistant. Mau bantuan cari produk yang cocok untuk kulitmu? Ceritakan jenis kulit dan masalahmu ya!</div>
+    </div>
+    <div class="chat-typing" id="chatTyping" style="display:none;">Sedang mengetik...</div>
+    <div class="chat-input-row">
+      <input type="text" id="chatInput" placeholder="Ketik pesan..." onkeydown="if(event.key==='Enter')sendChatMessage()">
+      <button class="chat-send-btn" onclick="sendChatMessage()"><span class="iconify" data-icon="mdi:send" data-width="18"></span></button>
+    </div>
+  </div>
+  <button class="chat-toggle" onclick="toggleChatPanel()" id="chatToggleBtn">
+    <span class="iconify" data-icon="mdi:chat-processing-outline" data-width="28"></span>
+    <span class="chat-notif"></span>
+  </button>
+</div>
+
+<button class="back-to-top" id="backToTop" onclick="window.scrollTo({top:0,behavior:'smooth'})"><span class="iconify" data-icon="mdi:chevron-up"></span></button>
+<div class="popup-overlay" id="popupOverlay"><div class="popup-box"><button class="popup-close" onclick="closePopup()"><span class="iconify" data-icon="mdi:close"></span></button><img src="https://picsum.photos/seed/skincare-gift-promo/600/300.jpg" alt="" class="popup-img"><div class="popup-content"><h3>🎂 Diskon 20% untuk Member Baru!</h3><p>Daftar sekarang dan nikmati diskon spesial untuk pembelian pertamamu.</p><div class="popup-form"><input type="email" placeholder="Email kamu..." id="popupEmail"><button onclick="popupSubscribe()">Klaim!</button></div><button class="popup-skip" onclick="closePopup()">Nanti saja</button></div></div></div>
+<div class="toast-container" id="toastContainer"></div>
+
+<script>
+/**
+ * ============================================================================
+ * SKIN1004 E-COMMERCE — FULL-STACK INTEGRATED FRONTEND
+ * ============================================================================
+ * 
+ * Architecture:
+ * - API Client Layer → connects to tRPC backend (Drizzle ORM + MySQL)
+ * - Local Data Fallback → works offline / without backend
+ * - Features: Products, Bundles, Cart, Checkout, Reviews, Chat, Orders, Wishlist
+ * 
+ * Backend API endpoints (tRPC):
+ * - /api/trpc/products.list, products.getById, products.getByLine
+ * - /api/trpc/bundles.list, bundles.getById
+ * - /api/trpc/blog.list, blog.getBySlug
+ * - /api/trpc/gallery.list
+ * - /api/trpc/wishlist.list, wishlist.add, wishlist.remove
+ * - /api/trpc/orders.create, orders.getByNumber, orders.list
+ * - /api/trpc/notifications.list, notifications.markAsRead
+ * - /api/trpc/payment.createPaymentIntent, payment.confirmPayment
+ * - /api/trpc/chat.sendMessage, chat.getChatHistory
+ * - /api/trpc/skincareGuide.getSkinTypes, skincareGuide.getRoutineBySkintType
+ * ============================================================================
+ */
+
+// ===== API CLIENT =====
+const API_BASE = window.__API_BASE__ || '/api/trpc';
+const apiClient = {
+  _cache: {},
+  _timeout: 8000,
+
+  async query(path, input) {
+    const cacheKey = path + JSON.stringify(input || {});
+    if (this._cache[cacheKey] && Date.now() - this._cache[cacheKey].ts < 60000) {
+      return this._cache[cacheKey].data;
+    }
+    try {
+      const params = input ? '?input=' + encodeURIComponent(JSON.stringify(input)) : '';
+      const controller = new AbortController();
+      const tid = setTimeout(() => controller.abort(), this._timeout);
+      const res = await fetch(API_BASE + '/' + path + params, { signal: controller.signal });
+      clearTimeout(tid);
+      if (!res.ok) throw new Error('API ' + res.status);
+      const json = await res.json();
+      const data = json.result?.data ?? json;
+      this._cache[cacheKey] = { data, ts: Date.now() };
+      return data;
+    } catch (e) {
+      console.warn('[API] Fallback to local data for', path, e.message);
+      return null;
+    }
+  },
+
+  async mutation(path, input) {
+    try {
+      const controller = new AbortController();
+      const tid = setTimeout(() => controller.abort(), this._timeout);
+      const res = await fetch(API_BASE + '/' + path, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(input),
+        signal: controller.signal
+      });
+      clearTimeout(tid);
+      if (!res.ok) throw new Error('API ' + res.status);
+      const json = await res.json();
+      return json.result?.data ?? json;
+    } catch (e) {
+      console.warn('[API] Mutation failed for', path, e.message);
+      return null;
+    }
+  }
+};
+
+// ===== LOCAL DATA (FALLBACK) =====
+const allProductsData=[
+  {id:1,line:"centella",brand:"Centella",name:"Madagascar Centella Ampoule Foam",desc:"Pembersih wajah pH seimbang (pH 5) dengan ekstrak Centella dari Madagascar",price:95000,originalPrice:null,rating:4.7,reviews:8432,badge:"bestseller",badgeClass:"line-centella",image:"https://files.manuscdn.com/user_upload_by_module/session_file/310519663665073178/RMbGUwZHXZzXefxW.webp"},
+  {id:2,line:"centella",brand:"Centella",name:"Madagascar Centella Toning Toner",desc:"Toner dengan Centella, PHA & Hyaluronic Acid — angkat sel kulit mati lembut",price:115000,originalPrice:null,rating:4.6,reviews:6543,badge:null,badgeClass:null,image:"https://files.manuscdn.com/user_upload_by_module/session_file/310519663665073178/CbYsZbsvEzGLXeNx.jpg"},
+  {id:3,line:"centella",brand:"Centella",name:"Madagascar Centella Ampoule",desc:"Serum penenang 100% Centella Asiatica — tenangkan kulit sensitif secara instan",price:185000,originalPrice:null,rating:4.9,reviews:12453,badge:"bestseller",badgeClass:"line-centella",image:"https://files.manuscdn.com/user_upload_by_module/session_file/310519663665073178/TMBZZaSzFRCOvZPU.png"},
+  {id:4,line:"centella",brand:"Centella",name:"Madagascar Centella Cream",desc:"Pelembap dengan Centella, Niacinamide, Squalene & Adenosine — perkuat barrier",price:165000,originalPrice:null,rating:4.8,reviews:7654,badge:null,badgeClass:null,image:"https://files.manuscdn.com/user_upload_by_module/session_file/310519663665073178/gQgElPvLSxxMVhGl.png"},
+  {id:5,line:"centella",brand:"Centella",name:"Madagascar Centella Air-Fit Suncream",desc:"Sunscreen dengan 3 ekstrak botani — melembapkan & menenangkan kulit",price:145000,originalPrice:null,rating:4.7,reviews:9876,badge:null,badgeClass:null,image:"https://files.manuscdn.com/user_upload_by_module/session_file/310519663665073178/KPKtmsKzRnGwzzYL.jpg"},
+  {id:6,line:"centella",brand:"Centella",name:"Madagascar Centella Spot Cream",desc:"Spot cream dengan Niacinamide — merawat PIH & noda hitam bekas jerawat",price:125000,originalPrice:null,rating:4.6,reviews:4321,badge:null,badgeClass:null,image:"https://files.manuscdn.com/user_upload_by_module/session_file/310519663665073178/TMBZZaSzFRCOvZPU.png"},
+  {id:7,line:"centella",brand:"Centella",name:"Madagascar Centella Air-Fit Suncream Plus",desc:"Physical sunscreen hasil akhir matte — cocok kulit kombinasi & berminyak",price:155000,originalPrice:null,rating:4.7,reviews:6543,badge:"new",badgeClass:"line-centella",image:"https://files.manuscdn.com/user_upload_by_module/session_file/310519663665073178/KPKtmsKzRnGwzzYL.jpg"},
+  {id:8,line:"centella",brand:"Centella",name:"Madagascar Centella Light Cleansing Oil",desc:"Cleansing oil ringan — bersihkan makeup & kotoran tanpa menyumbat pori",price:145000,originalPrice:170000,rating:4.8,reviews:8921,badge:"sale",badgeClass:"line-centella",image:"https://files.manuscdn.com/user_upload_by_module/session_file/310519663665073178/tBctDFBYDyIpOlkX.jpg"},
+  {id:9,line:"poremizing",brand:"Poremizing",name:"Centella Poremizing Deep Cleansing Foam",desc:"Bersihkan minyak & kotoran hingga pori optimal tanpa kulit kering",price:99000,originalPrice:null,rating:4.5,reviews:3218,badge:null,badgeClass:null,image:"https://files.manuscdn.com/user_upload_by_module/session_file/310519663665073178/RMbGUwZHXZzXefxW.webp"},
+  {id:10,line:"poremizing",brand:"Poremizing",name:"Centella Poremizing Clear Toner",desc:"Toner dengan Himalayan Pink Salt — bersihkan pori & kontrol sebum",price:115000,originalPrice:null,rating:4.6,reviews:2876,badge:null,badgeClass:null,image:"https://files.manuscdn.com/user_upload_by_module/session_file/310519663665073178/CbYsZbsvEzGLXeNx.jpg"},
+  {id:11,line:"poremizing",brand:"Poremizing",name:"Centella Poremizing Fresh Ampoule",desc:"Ampoule dengan Peptide 9 Complex & Himalayan Pink Salt",price:165000,originalPrice:null,rating:4.7,reviews:4312,badge:"new",badgeClass:"line-poremizing",image:"https://files.manuscdn.com/user_upload_by_module/session_file/310519663665073178/JBgejkIaQfBgGHPs.webp"},
+  {id:12,line:"poremizing",brand:"Poremizing",name:"Centella Poremizing Light Gel Cream",desc:"Pelembap gel ringan — segar, menenangkan, mencerahkan, bersihkan pori",price:135000,originalPrice:null,rating:4.6,reviews:3456,badge:null,badgeClass:null,image:"https://files.manuscdn.com/user_upload_by_module/session_file/310519663665073178/gQgElPvLSxxMVhGl.png"},
+  {id:13,line:"poremizing",brand:"Poremizing",name:"Centella Poremizing Quick Mask Pack",desc:"Masker clay untuk pori-pori & sebum berlebih — detox pori instan",price:125000,originalPrice:148000,rating:4.7,reviews:2876,badge:"sale",badgeClass:"line-poremizing",image:"https://files.manuscdn.com/user_upload_by_module/session_file/310519663665073178/RMbGUwZHXZzXefxW.webp"},
+  {id:14,line:"hyalucica",brand:"Hyalu-Cica",name:"Madagascar Centella Hyalu-Cica Brightening Toner",desc:"Toner dengan HA & Centella — angkat sel kulit mati, melembapkan, cerahkan",price:125000,originalPrice:null,rating:4.7,reviews:5432,badge:null,badgeClass:null,image:"https://files.manuscdn.com/user_upload_by_module/session_file/310519663665073178/CbYsZbsvEzGLXeNx.jpg"},
+  {id:15,line:"hyalucica",brand:"Hyalu-Cica",name:"Madagascar Centella Hyalu-Cica First Serum",desc:"First serum dengan Centella, HA & Comparex — hidrasi & tenangkan iritasi",price:195000,originalPrice:null,rating:4.8,reviews:4123,badge:"new",badgeClass:"line-hyalucica",image:"https://files.manuscdn.com/user_upload_by_module/session_file/310519663665073178/TMBZZaSzFRCOvZPU.png"},
+  {id:16,line:"hyalucica",brand:"Hyalu-Cica",name:"Madagascar Centella Hyalu-Cica Cream",desc:"Pelembap hidrasi 100 jam — hidrasi kulit kering dari lapisan terdalam",price:175000,originalPrice:null,rating:4.8,reviews:6543,badge:"bestseller",badgeClass:"line-hyalucica",image:"https://files.manuscdn.com/user_upload_by_module/session_file/310519663665073178/gQgElPvLSxxMVhGl.png"},
+  {id:17,line:"hyalucica",brand:"Hyalu-Cica",name:"Madagascar Centella Hyalu-Cica Water-Fit Sun Serum",desc:"Sunscreen ringan SPF50+ PA++++ — lindungi UV, cerahkan, lembapkan",price:155000,originalPrice:null,rating:4.9,reviews:15892,badge:"bestseller",badgeClass:"line-hyalucica",image:"https://files.manuscdn.com/user_upload_by_module/session_file/310519663665073178/IKvQSTHlZPctDlvo.jpg"},
+  {id:18,line:"hyalucica",brand:"Hyalu-Cica",name:"Madagascar Centella Hyalu-Cica Silky-Fit Sun Stick",desc:"Sun stick sweatproof & oilproof — kontrol sebum, cocok kulit berminyak",price:165000,originalPrice:null,rating:4.6,reviews:7654,badge:"new",badgeClass:"line-hyalucica",image:"https://files.manuscdn.com/user_upload_by_module/session_file/310519663665073178/KPKtmsKzRnGwzzYL.jpg"},
+  {id:19,line:"brightening",brand:"Tone Brightening",name:"Madagascar Centella Tone Brightening Cleansing Gel Foam",desc:"Pembersih dengan surfaktan alami — bersih optimal, wajah lebih cerah",price:99000,originalPrice:null,rating:4.5,reviews:4321,badge:null,badgeClass:null,image:"https://files.manuscdn.com/user_upload_by_module/session_file/310519663665073178/RMbGUwZHXZzXefxW.webp"},
+  {id:20,line:"brightening",brand:"Tone Brightening",name:"Madagascar Centella Tone Brightening Capsule Ampoule",desc:"Ampoule brightening dengan Glutathione kapsul & Centella — ratakan warna",price:210000,originalPrice:null,rating:4.9,reviews:6734,badge:"bestseller",badgeClass:"line-brightening",image:"https://files.manuscdn.com/user_upload_by_module/session_file/310519663665073178/PuqyHlvQxCetyjWI.jpg"},
+  {id:21,line:"brightening",brand:"Tone Brightening",name:"Madagascar Centella Tone Brightening Cream",desc:"Krim brightening Niacinamide & Centella — kurangi hiperpigmentasi",price:195000,originalPrice:225000,rating:4.7,reviews:5432,badge:"sale",badgeClass:"line-brightening",image:"https://files.manuscdn.com/user_upload_by_module/session_file/310519663665073178/gQgElPvLSxxMVhGl.png"},
+  {id:22,line:"brightening",brand:"Tone Brightening",name:"Madagascar Centella Tone Brightening Tone-Up Sunscreen SPF50+",desc:"Sunscreen tone-up — cerahkan instan & lindungi dari UV",price:159000,originalPrice:null,rating:4.6,reviews:8765,badge:null,badgeClass:null,image:"https://files.manuscdn.com/user_upload_by_module/session_file/310519663665073178/KPKtmsKzRnGwzzYL.jpg"},
+  {id:23,line:"probiocica",brand:"Probio-Cica",name:"Madagascar Centella Probio-Cica Essence Toner",desc:"Essence toner Centella fermentasi, Cica-Ceramides & Lactobacillus",price:135000,originalPrice:null,rating:4.7,reviews:3456,badge:"new",badgeClass:"line-probiocica",image:"https://files.manuscdn.com/user_upload_by_module/session_file/310519663665073178/CbYsZbsvEzGLXeNx.jpg"},
+  {id:24,line:"probiocica",brand:"Probio-Cica",name:"Madagascar Centella Probio-Cica Ampoule",desc:"Ampoule menenangkan & memperkuat skin barrier untuk kulit sensitif",price:225000,originalPrice:null,rating:4.8,reviews:5432,badge:"bestseller",badgeClass:"line-probiocica",image:"https://files.manuscdn.com/user_upload_by_module/session_file/310519663665073178/zxXWFdcgpxmtmKsI.jpg"},
+  {id:25,line:"probiocica",brand:"Probio-Cica",name:"Madagascar Centella Probio-Cica Enrich Cream",desc:"Moisturizer Macadamia & Moringa Seed Oil — anti-penuaan, tidak menyumbat pori",price:185000,originalPrice:null,rating:4.7,reviews:4321,badge:null,badgeClass:null,image:"https://files.manuscdn.com/user_upload_by_module/session_file/310519663665073178/gQgElPvLSxxMVhGl.png"},
+  {id:26,line:"probiocica",brand:"Probio-Cica",name:"Madagascar Centella Probio-Cica Bifida Ampoule",desc:"Ampoule dengan Bifida Ferment — repair barrier kulit secara intensif",price:235000,originalPrice:null,rating:4.7,reviews:3218,badge:"new",badgeClass:"line-probiocica",image:"https://files.manuscdn.com/user_upload_by_module/session_file/310519663665073178/zxXWFdcgpxmtmKsI.jpg"},
+  {id:27,line:"teatrica",brand:"Tea-Trica",name:"Madagascar Centella Tea-Trica BHA Foam",desc:"Pembersih BHA & Tea Tree — bersihkan kotoran, kontrol minyak berlebih",price:105000,originalPrice:null,rating:4.6,reviews:5432,badge:null,badgeClass:null,image:"https://files.manuscdn.com/user_upload_by_module/session_file/310519663665073178/RMbGUwZHXZzXefxW.webp"},
+  {id:28,line:"teatrica",brand:"Tea-Trica",name:"Madagascar Centella Tea-Trica Purifying Toner",desc:"Toner meredakan jerawat, kontrol sebum & bersihkan pori",price:115000,originalPrice:null,rating:4.6,reviews:4521,badge:null,badgeClass:null,image:"https://files.manuscdn.com/user_upload_by_module/session_file/310519663665073178/CbYsZbsvEzGLXeNx.jpg"},
+  {id:29,line:"teatrica",brand:"Tea-Trica",name:"Madagascar Centella Tea-Trica Relief Ampoule",desc:"Serum anti-acne 77% Tea Tree + Centella — redakan kemerahan jerawat",price:175000,originalPrice:null,rating:4.8,reviews:6789,badge:"bestseller",badgeClass:"line-teatrica",image:"https://files.manuscdn.com/user_upload_by_module/session_file/310519663665073178/akTRkNPbGxqcejPi.png"},
+  {id:30,line:"teatrica",brand:"Tea-Trica",name:"Madagascar Centella Tea-Trica B5 Cream",desc:"Pelembap Panthenol, Tea Tree & Centella — atasi jerawat, kuatkan barrier",price:155000,originalPrice:null,rating:4.7,reviews:5432,badge:"new",badgeClass:"line-teatrica",image:"https://files.manuscdn.com/user_upload_by_module/session_file/310519663665073178/hqXxMYAGcXPtJXfY.png"},
+  {id:31,line:"teatrica",brand:"Tea-Trica",name:"Madagascar Centella Tea-Trica Soothing Serum",desc:"Serum menenangkan jerawat merah dengan Centella & Tea Tree extract",price:155000,originalPrice:null,rating:4.5,reviews:3456,badge:null,badgeClass:null,image:"https://files.manuscdn.com/user_upload_by_module/session_file/310519663665073178/akTRkNPbGxqcejPi.png"}
+];
+
+const bundles=[
+  {id:"centella-set",name:"Centella Calming Set",desc:"Rangkaian lengkap untuk kulit sensitif — tenangkan & perbaiki",badge:"Hot Deal",badgeClass:"hot",items:"Ampoule Foam + Toning Toner + Ampoule + Cream",originalTotal:560000,price:429000,images:["https://files.manuscdn.com/user_upload_by_module/session_file/310519663665073178/RMbGUwZHXZzXefxW.webp","https://files.manuscdn.com/user_upload_by_module/session_file/310519663665073178/CbYsZbsvEzGLXeNx.jpg","https://files.manuscdn.com/user_upload_by_module/session_file/310519663665073178/TMBZZaSzFRCOvZPU.png"]},
+  {id:"hyalu-set",name:"Hyalu-Cica Glow Set",desc:"Rangkaian hidrasi & cerahan — lembapkan hingga 100 jam + UV",badge:"Best Value",badgeClass:"value",items:"Brightening Toner + First Serum + Cream + Water-Fit Sun",originalTotal:650000,price:499000,images:["https://files.manuscdn.com/user_upload_by_module/session_file/310519663665073178/CbYsZbsvEzGLXeNx.jpg","https://files.manuscdn.com/user_upload_by_module/session_file/310519663665073178/TMBZZaSzFRCOvZPU.png","https://files.manuscdn.com/user_upload_by_module/session_file/310519663665073178/gQgElPvLSxxMVhGl.png"]},
+  {id:"tea-set",name:"Tea-Trica Clear Skin Set",desc:"Rangkaian anti-acne — bersihkan, tenangkan, & kuatkan barrier",badge:"Starter Kit",badgeClass:"starter",items:"BHA Foam + Purifying Toner + Relief Ampoule + B5 Cream",originalTotal:549000,price:419000,images:["https://files.manuscdn.com/user_upload_by_module/session_file/310519663665073178/RMbGUwZHXZzXefxW.webp","https://files.manuscdn.com/user_upload_by_module/session_file/310519663665073178/CbYsZbsvEzGLXeNx.jpg","https://files.manuscdn.com/user_upload_by_module/session_file/310519663665073178/akTRkNPbGxqcejPi.png"]}
+];
+
+// ===== GLOBAL ULASAN =====
+const globalUlasan=[];
+function seedUlasan(){
+  [
+    {productName:"Madagascar Centella Ampoule",name:"Sarah Amelia",rating:5,text:"Produk ini benar-benar menyelamatkan kulit sensitifku! Kemerahan berkurang signifikan hanya dalam 2 minggu pemakaian.",date:"24 Maret 2026",avatar:"https://picsum.photos/seed/sarah-amelia/80/80.jpg"},
+    {productName:"Madagascar Centella Ampoule",name:"Budi Santoso",rating:5,text:"Awalnya ragu, tapi hasilnya luar biasa. Kulitku jadi lebih tenang dan tidak lagi mudah iritasi. Sangat recommended!",date:"18 Februari 2026",avatar:"https://picsum.photos/seed/budi-santoso/80/80.jpg"},
+    {productName:"Hyalu-Cica Water-Fit Sun Serum",name:"Ratna Dewi",rating:5,text:"Sunscreen terbaik yang pernah aku coba! Ringan banget, tidak ada white cast, dan tidak berminyak.",date:"5 Maret 2026",avatar:"https://picsum.photos/seed/ratna-dewi/80/80.jpg"},
+    {productName:"Tea-Trica Relief Ampoule",name:"Dina Kartika",rating:4,text:"Ampoule ini sangat membantu meredakan jerawat aktifku. Kemerahan di sekitar jerawat juga berkurang.",date:"12 Januari 2026",avatar:"https://picsum.photos/seed/dina-kartika/80/80.jpg"},
+    {productName:"Probio-Cica Ampoule",name:"Faisal Rahman",rating:5,text:"Skin barrier-ku yang rusak perlahan membaik setelah pakai ini selama 3 minggu. Sekarang kulitku jauh lebih kuat.",date:"28 Desember 2025",avatar:"https://picsum.photos/seed/faisal-rahman/80/80.jpg"},
+    {productName:"Tone Brightening Capsule Ampoule",name:"Mega Putri",rating:5,text:"Flek hitam bekas jerawatku mulai memudar setelah 1 bulan. Skin tone-ku juga jadi lebih merata!",date:"15 Februari 2026",avatar:"https://picsum.photos/seed/mega-putri/80/80.jpg"}
+  ].forEach(s=>globalUlasan.push(s));
+}
+seedUlasan();
+
+const detailProducts=[
+  {name:"Madagascar Centella Ampoule",desc:"Serum penenang 100% Centella Asiatica dari Madagascar.",price:185000,originalPrice:null,image:"https://files.manuscdn.com/user_upload_by_module/session_file/310519663665073178/TMBZZaSzFRCOvZPU.png"},
+  {name:"Hyalu-Cica Water-Fit Sun Serum",desc:"Sunscreen ringan SPF50+ PA++++ dengan HA & Centella.",price:155000,originalPrice:null,image:"https://files.manuscdn.com/user_upload_by_module/session_file/310519663665073178/IKvQSTHlZPctDlvo.jpg"},
+  {name:"Probio-Cica Ampoule",desc:"Serum memperkuat skin barrier dengan Probiotics & Centella.",price:225000,originalPrice:null,image:"https://files.manuscdn.com/user_upload_by_module/session_file/310519663665073178/zxXWFdcgpxmtmKsI.jpg"},
+  {name:"Tone Brightening Capsule Ampoule",desc:"Ampoule brightening Glutathione kapsul & Centella.",price:210000,originalPrice:null,image:"https://files.manuscdn.com/user_upload_by_module/session_file/310519663665073178/PuqyHlvQxCetyjWI.jpg"},
+  {name:"Tea-Trica Relief Ampoule",desc:"Serum anti-acne 77% Tea Tree + Centella.",price:175000,originalPrice:null,image:"https://files.manuscdn.com/user_upload_by_module/session_file/310519663665073178/akTRkNPbGxqcejPi.png"},
+  {name:"Tea-Trica B5 Cream",desc:"Pelembap Panthenol & Tea Tree — atasi jerawat, kuatkan barrier.",price:155000,originalPrice:null,image:"https://files.manuscdn.com/user_upload_by_module/session_file/310519663665073178/hqXxMYAGcXPtJXfY.png"}
+];
+
+// ===== HELPERS =====
+function formatPrice(p){return 'Rp'+p.toLocaleString('id-ID')}
+
+function renderStars(r,size){
+  size=size||13;let s='';const full=Math.floor(r);const half=r-full>=0.3;
+  for(let i=0;i<5;i++){
+    if(i<full) s+='<span class="iconify" data-icon="mdi:star" style="font-size:'+size+'px;"></span>';
+    else if(i===full&&half) s+='<span class="iconify" data-icon="mdi:star-half-full" style="font-size:'+size+'px;"></span>';
+    else s+='<span class="iconify" data-icon="mdi:star-outline" style="font-size:'+size+'px;color:#d4d4d4;"></span>';
+  }
+  return s;
+}
+
+const skinImages={
+  productHold:"https://files.manuscdn.com/user_upload_by_module/session_file/310519663665073178/TMBZZaSzFRCOvZPU.png",
+  faceGlow:"https://files.manuscdn.com/user_upload_by_module/session_file/310519663665073178/gQgElPvLSxxMVhGl.png",
+  hyaluBottle:"https://files.manuscdn.com/user_upload_by_module/session_file/310519663665073178/CbYsZbsvEzGLXeNx.jpg",
+  teaTricaKit:"https://files.manuscdn.com/user_upload_by_module/session_file/310519663665073178/akTRkNPbGxqcejPi.png"
+};
+
+function createProductCard(p,i){
+  const d=p.originalPrice?Math.round((1-p.price/p.originalPrice)*100):null;
+  let bh='';
+  if(p.badge==='bestseller')bh='<span class="badge '+(p.badgeClass||'bestseller')+'">#1 Best</span>';
+  else if(p.badge==='new')bh='<span class="badge '+(p.badgeClass||'new')+'">New</span>';
+  else if(p.badge==='sale')bh='<span class="badge '+(p.badgeClass||'sale')+'">-'+d+'%</span>';
+  const safeName=p.name.replace(/'/g,"\\'");
+  const pIdx = allProductsData.findIndex(x=>x.id===p.id);
+  return '<div class="product-card reveal '+(i>0?'delay-'+Math.min(i*100,300):'')+'" data-line="'+p.line+'" onclick="openPDP('+pIdx+')"><div class="product-img-wrap">'+(bh?'<div class="product-badge">'+bh+'</div>':'')+'<button class="product-wishlist" onclick="event.stopPropagation();toggleWish(this,'+p.id+')" aria-label="Wishlist"><span class="iconify" data-icon="mdi:heart-outline" data-width="18"></span></button><img src="'+p.image+'" alt="'+p.name+'" class="product-img" loading="lazy"><div class="product-quick-add"><button class="quick-add-btn" onclick="event.stopPropagation();addToCart(\''+safeName+'\')">+ Keranjang</button></div></div><div class="product-info"><div class="product-brand">'+p.brand+'</div><div class="product-name">'+p.name+'</div><div class="product-desc">'+p.desc+'</div><div class="product-rating"><div class="stars">'+renderStars(p.rating)+'</div><span class="rating-count">('+p.reviews.toLocaleString()+')</span></div><div class="product-price"><span class="price-current">'+formatPrice(p.price)+'</span>'+(p.originalPrice?'<span class="price-original">'+formatPrice(p.originalPrice)+'</span>':'')+(d?'<span class="price-discount">-'+d+'%</span>':'')+'</div></div></div>';
+}
+
+function createDetailProductCard(p,i){
+  const d=p.originalPrice?Math.round((1-p.price/p.originalPrice)*100):null;
+  const safeName=p.name.replace(/'/g,"\\'");
+  return '<div class="detail-product-card reveal '+(i>0?'delay-'+Math.min(i*100,300):'')+'" onclick="addToCart(\''+safeName+'\')"><img src="'+p.image+'" alt="'+p.name+'" loading="lazy"><div class="detail-product-card-info"><h4>'+p.name+'</h4><p>'+p.desc+'</p><div class="product-price"><span class="price-current">'+formatPrice(p.price)+'</span>'+(p.originalPrice?'<span class="price-original">'+formatPrice(p.originalPrice)+'</span>':'')+(d?'<span class="price-discount">-'+d+'%</span>':'')+'</div><button class="detail-product-add-btn" onclick="event.stopPropagation();addToCart(\''+safeName+'\')">+ Tambah ke Keranjang</button></div></div>';
+}
+
+// ===== RENDER BUNDLES =====
+function renderBundles(){
+  // Try API first
+  apiClient.query('bundles.list').then(apiBundles => {
+    if(apiBundles && apiBundles.length) renderBundlesUI(apiBundles);
+    else renderBundlesUI(bundles); // fallback
+  });
+}
+
+function renderBundlesUI(data){
+  document.getElementById('bundleGrid').innerHTML=data.map(function(b){
+    const save=b.originalTotal-b.price;
+    const savePct=Math.round(save/b.originalTotal*100);
+    const imgs = b.images || (b.productIds ? b.productIds.map(()=>'https://picsum.photos/seed/bundle-'+b.id+'/300/300.jpg') : []);
+    return '<div class="bundle-card'+(b.id==='hyalu-set'?' featured':'')+'"><div class="bundle-badge '+b.badgeClass+'">'+b.badge+'</div><div class="bundle-images">'+imgs.map(function(img){return '<img src="'+img+'" alt="" loading="lazy">'}).join('')+'</div><div class="bundle-content"><div class="bundle-name">'+b.name+'</div><div class="bundle-desc">'+b.desc+'</div><div class="bundle-items">📦 '+(b.items||'')+'</div><div class="bundle-pricing"><span class="bundle-price-current">'+formatPrice(b.price)+'</span><span class="bundle-price-original">'+formatPrice(b.originalTotal)+'</span><span class="bundle-save">Hemat '+savePct+'%</span></div><button class="bundle-add-btn" onclick="addBundleToCart(\''+b.id+'\')"><span class="iconify" data-icon="mdi:cart-plus" data-width="18"></span> Tambah ke Keranjang</button></div></div>';
+  }).join('');
+}
+
+function renderPromoBanners(){
+  const bestsellerSection=document.getElementById('bestsellers');
+  if(bestsellerSection&&!document.getElementById('promoBanner1')){
+    const promo1=document.createElement('div');
+    promo1.id='promoBanner1';
+    promo1.className='reveal';
+    promo1.style.cssText='max-width:1400px;margin:0 auto;padding:0 24px;';
+    promo1.innerHTML='<div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;border-radius:24px;overflow:hidden;margin-bottom:20px;"><div style="position:relative;border-radius:24px;overflow:hidden;cursor:pointer;min-height:280px;" onclick="filterLine(\'centella\')"><img src="'+skinImages.productHold+'" alt="SKIN1004 Centella" style="width:100%;height:100%;object-fit:cover;min-height:280px;display:block;"><div style="position:absolute;inset:0;background:linear-gradient(135deg,rgba(249,115,22,.78),rgba(249,115,22,.4));display:flex;flex-direction:column;justify-content:center;padding:32px;"><span style="color:white;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;margin-bottom:8px;">🍊 Centella Line</span><span style="font-family:Playfair Display,serif;color:white;font-size:28px;font-weight:600;line-height:1.1;margin-bottom:8px;">100% Pure<br>Centella</span><span style="color:rgba(255,255,255,.9);font-size:13px;">Menenangkan &amp; memperbaiki kulit sensitif</span></div></div><div style="position:relative;border-radius:24px;overflow:hidden;cursor:pointer;min-height:280px;" onclick="filterLine(\'hyalucica\')"><img src="'+skinImages.hyaluBottle+'" alt="SKIN1004 Hyalu-Cica" style="width:100%;height:100%;object-fit:cover;min-height:280px;display:block;"><div style="position:absolute;inset:0;background:linear-gradient(135deg,rgba(59,130,246,.72),rgba(59,130,246,.35));display:flex;flex-direction:column;justify-content:center;padding:32px;"><span style="color:white;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;margin-bottom:8px;">💧 Hyalu-Cica Line</span><span style="font-family:Playfair Display,serif;color:white;font-size:28px;font-weight:600;line-height:1.1;margin-bottom:8px;">Hidrasi 100 Jam<br>Hyalu-Cica</span><span style="color:rgba(255,255,255,.9);font-size:13px;">7 jenis HA + Centella untuk hidrasi maksimal</span></div></div></div>';
+    bestsellerSection.after(promo1);
+  }
+
+  const aboutSection=document.getElementById('about');
+  if(aboutSection&&!document.getElementById('promoBannerTea')){
+    const promoTea=document.createElement('div');
+    promoTea.id='promoBannerTea';
+    promoTea.className='reveal';
+    promoTea.style.cssText='max-width:1400px;margin:0 auto;padding:0 24px;';
+    promoTea.innerHTML='<div style="position:relative;border-radius:24px;overflow:hidden;margin:20px 0;cursor:pointer;min-height:240px;" onclick="filterLine(\'teatrica\')"><img src="'+skinImages.teaTricaKit+'" alt="SKIN1004 Tea-Trica Kit" style="width:100%;height:100%;object-fit:cover;min-height:240px;display:block;"><div style="position:absolute;inset:0;background:linear-gradient(90deg,rgba(34,197,94,.82) 0%,rgba(34,197,94,.4) 50%,transparent 100%);display:flex;align-items:center;padding:40px 48px;"><div style="max-width:420px;"><span style="display:inline-block;padding:5px 14px;background:rgba(255,255,255,.15);color:white;border-radius:50px;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;margin-bottom:12px;">🍵 Travel Kit</span><div style="font-family:Playfair Display,serif;color:white;font-size:30px;font-weight:600;line-height:1.1;margin-bottom:10px;">Tea-Trica<br>Travel Kit</div><div style="color:rgba(255,255,255,.9);font-size:14px;line-height:1.6;">Rangkaian anti-acne portable — bisa dibawa ke mana saja!</div></div></div></div>';
+    aboutSection.after(promoTea);
+  }
+
+  const bundleSection=document.getElementById('bundles');
+  if(bundleSection&&!document.getElementById('promoBanner2')){
+    const promo2=document.createElement('div');
+    promo2.id='promoBanner2';
+    promo2.className='reveal';
+    promo2.style.cssText='max-width:1400px;margin:0 auto;padding:0 24px;';
+    promo2.innerHTML='<div style="position:relative;border-radius:24px;overflow:hidden;margin-top:20px;cursor:pointer;min-height:260px;" onclick="filterLine(\'teatrica\')"><img src="'+skinImages.faceGlow+'" alt="SKIN1004 Results" style="width:100%;height:100%;object-fit:cover;min-height:260px;display:block;"><div style="position:absolute;inset:0;background:linear-gradient(90deg,rgba(26,26,46,.82) 0%,rgba(26,26,46,.4) 50%,transparent 100%);display:flex;align-items:center;padding:40px 48px;"><div style="max-width:450px;"><span style="display:inline-block;padding:5px 14px;background:rgba(255,255,255,.15);color:white;border-radius:50px;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;margin-bottom:12px;">✨ Real Results</span><div style="font-family:Playfair Display,serif;color:white;font-size:32px;font-weight:600;line-height:1.1;margin-bottom:10px;">Kulit Tenang,<br>Glow Alami</div><div style="color:rgba(255,255,255,.85);font-size:14px;line-height:1.6;margin-bottom:20px;">Ribuan pengguna sudah membuktikan khasiat Centella Asiatica dari Madagascar.</div></div></div></div>';
+    bundleSection.after(promo2);
+  }
+}
+
+// ===== RENDER FUNCTIONS =====
+const bestsellers=allProductsData.filter(function(p){return p.badge==='bestseller'}).slice(0,4);
+function renderBestsellers(){document.getElementById('bestsellerGrid').innerHTML=bestsellers.map(function(p,i){return createProductCard(p,i)}).join('')}
+
+let currentFilter='all';
+function getFilteredSorted(){
+  let filtered=currentFilter==='all'?[].concat(allProductsData):allProductsData.filter(function(p){return p.line===currentFilter});
+  const maxPrice=parseFloat(document.getElementById('filterMaxPrice').value)||Infinity;
+  const minRating=parseFloat(document.getElementById('filterMinRating').value)||0;
+  const sort=document.getElementById('sortSelect').value;
+  filtered=filtered.filter(function(p){return p.price<=maxPrice&&p.rating>=minRating});
+  if(sort==='price-low')filtered.sort(function(a,b){return a.price-b.price});
+  else if(sort==='price-high')filtered.sort(function(a,b){return b.price-a.price});
+  else if(sort==='rating')filtered.sort(function(a,b){return b.rating-a.rating});
+  else if(sort==='reviews')filtered.sort(function(a,b){return b.reviews-a.reviews});
+  else if(sort==='name-az')filtered.sort(function(a,b){return a.name.localeCompare(b.name)});
+  return filtered;
+}
+
+function renderActiveFilters(){
+  const el=document.getElementById('activeFilters');const tags=[];
+  if(currentFilter!=='all'){
+    const label={'centella':'🍊 Centella','poremizing':'🌸 Poremizing','hyalucica':'💧 Hyalu-Cica','brightening':'✨ Brightening','probiocica':'🛡️ Probio-Cica','teatrica':'🍵 Tea-Trica'}[currentFilter]||currentFilter;
+    tags.push('<span class="active-filter-tag">'+label+' <button onclick="filterLine(\'all\')">✕</button></span>');
+  }
+  const mp=parseFloat(document.getElementById('filterMaxPrice').value);
+  if(mp)tags.push('<span class="active-filter-tag">💰 ≤'+formatPrice(mp)+' <button onclick="document.getElementById(\'filterMaxPrice\').value=\'\';applyFilters()">✕</button></span>');
+  const mr=parseFloat(document.getElementById('filterMinRating').value);
+  if(mr)tags.push('<span class="active-filter-tag">⭐ ≥'+mr+' <button onclick="document.getElementById(\'filterMinRating\').value=\'0\';applyFilters()">✕</button></span>');
+  const sv=document.getElementById('sortSelect').value;
+  if(sv!=='default'){
+    const sl={'price-low':'Harga ↓','price-high':'Harga ↑','rating':'Rating ↓','reviews':'Review ↓','name-az':'A→Z'}[sv];
+    tags.push('<span class="active-filter-tag">📊 '+sl+' <button onclick="document.getElementById(\'sortSelect\').value=\'default\';applyFilters()">✕</button></span>');
+  }
+  el.innerHTML=tags.join('');
+}
+
+function renderAllProducts(filter){
+  currentFilter=filter;
+  // Try fetching from API with the selected line filter
+  apiClient.query('products.list', { line: filter === 'all' ? undefined : filter }).then(apiProducts => {
+    const dataToRender = (apiProducts && apiProducts.length) ? apiProducts : getFilteredSorted();
+    renderProductGridUI(dataToRender);
+  });
+}
+
+function renderProductGridUI(filtered){
+  const grid=document.getElementById('allProductGrid');
+  if(filtered.length===0){grid.innerHTML='<div class="no-products-msg"><span>🔍</span>Tidak ada produk yang cocok dengan filter kamu.<br>Coba ubah filter atau reset.</div>'}
+  else{grid.innerHTML=filtered.map(function(p,i){return createProductCard(p,i)}).join('')}
+  document.querySelectorAll('.line-tab').forEach(function(t){t.classList.remove('active')});
+  const at=document.querySelector('.line-tab[onclick*="'+currentFilter+'"]');
+  if(at)at.classList.add('active');else document.querySelector('.line-tab').classList.add('active');
+  renderActiveFilters();
+  setTimeout(revealOnScroll,100);
+}
+
+function applyFilters(){renderAllProducts(currentFilter)}
+
+function filterLine(line){
+  renderAllProducts(line);
+  if(currentPage==='main'){const s=document.getElementById('products');if(s)s.scrollIntoView({behavior:'smooth'})}
+  else{goHome();setTimeout(function(){renderAllProducts(line);const s=document.getElementById('products');if(s)s.scrollIntoView({behavior:'smooth'})},700)}
+}
+
+function addBundleToCart(id){
+  const b=bundles.find(function(x){return x.id===id});if(!b)return;
+  cartCount++;updateCartCount();
+  showToast('🎁 '+b.name+' ditambahkan ke keranjang!');
+}
+
+// Init Renders
+renderBestsellers();
+renderAllProducts('all');
+renderBundles();
+renderPromoBanners();
+document.getElementById('detailProductGrid').innerHTML=detailProducts.map(function(p,i){return createDetailProductCard(p,i)}).join('');
+
+// ===== PAGE NAV =====
+let currentPage='main';
+function switchPage(showId,hideIds){
+  const t=document.getElementById('pageTransition');
+  t.style.transformOrigin='bottom';t.classList.add('active');
+  setTimeout(function(){
+    hideIds.forEach(function(id){document.getElementById(id).classList.remove('active')});
+    document.getElementById(showId).classList.add('active');
+    currentPage=showId==='mainPage'?'main':showId==='pdpPage'?'pdp':'detail';
+    window.scrollTo({top:0,behavior:'instant'});
+    t.style.transformOrigin='top';
+    setTimeout(function(){t.classList.remove('active');setTimeout(revealOnScroll,100);if(showId==='mainPage')setTimeout(renderPromoBanners,200)},100)
+  },500);
+}
+function navigateToDetail(){switchPage('detailPage',['mainPage','pdpPage']);setTimeout(renderDetailUlasan,600)}
+function goHome(){switchPage('mainPage',['detailPage','pdpPage'])}
+function scrollToSection(id){
+  if(currentPage!=='main'){goHome();setTimeout(function(){const el=document.getElementById(id);if(el)el.scrollIntoView({behavior:'smooth'})},700)}
+  else{const el=document.getElementById(id);if(el)el.scrollIntoView({behavior:'smooth'})}
+}
+
+// ===== PDP =====
+let pdpProduct=null;let pdpQty=1;let currentThumbIdx=0;let pdpImages=[];
+
+function openPDP(idx){
+  pdpProduct=allProductsData[idx];if(!pdpProduct)return;
+  pdpQty=1;currentThumbIdx=0;
+  const seedBase=pdpProduct.line+'-gallery';
+  pdpImages=[
+    pdpProduct.image,
+    'https://picsum.photos/seed/'+seedBase+'-1/600/600.jpg',
+    'https://picsum.photos/seed/'+seedBase+'-2/600/600.jpg',
+    'https://picsum.photos/seed/'+seedBase+'-3/600/600.jpg'
+  ];
+  if(pdpProduct.line==='centella'){pdpImages[1]=skinImages.productHold;pdpImages[2]=skinImages.faceGlow}
+  else if(pdpProduct.line==='hyalucica'){pdpImages[1]=skinImages.hyaluBottle;pdpImages[2]=skinImages.faceGlow}
+  else if(pdpProduct.line==='teatrica'){pdpImages[1]=skinImages.teaTricaKit;pdpImages[2]=skinImages.faceGlow}
+  else{pdpImages[1]=skinImages.faceGlow;pdpImages[2]=skinImages.productHold}
+  
+  switchPage('pdpPage',['mainPage','detailPage']);
+  setTimeout(function(){renderPDP()},550);
+}
+
+function renderPDP(){
+  if(!pdpProduct)return;const p=pdpProduct;
+  const d=p.originalPrice?Math.round((1-p.price/p.originalPrice)*100):null;
+  const lineColors={centella:'background:#fff7ed;color:#9a3412;border:1px solid #fed7aa',poremizing:'background:#fdf2f8;color:#9d174d;border:1px solid #fbcfe8',hyalucica:'background:#eff6ff;color:#1e40af;border:1px solid #bfdbfe',brightening:'background:#f7f7f6;color:#44403c;border:1px solid #d6d3d1',probiocica:'background:#fef3c7;color:#78350f;border:1px solid #fcd34d',teatrica:'background:#f0fdf4;color:#166534;border:1px solid #bbf7d0'};
+  const lineEmojis={centella:'🍊',poremizing:'🌸',hyalucica:'💧',brightening:'✨',probiocica:'🛡️',teatrica:'🍵'};
+  const lineNames={centella:'Centella',poremizing:'Poremizing',hyalucica:'Hyalu-Cica',brightening:'Tone Brightening',probiocica:'Probio-Cica',teatrica:'Tea-Trica'};
+  
+  document.getElementById('pdpMainImg').src=pdpImages[0];
+  document.getElementById('pdpThumbnails').innerHTML=pdpImages.map(function(img,i){return '<div class="pdp-thumb '+(i===0?'active':'')+'" onclick="selectThumb('+i+')"><img src="'+img+'" alt="" loading="lazy"></div>'}).join('');
+  document.getElementById('pdpInfo').innerHTML=
+    '<div class="pdp-brand">'+p.brand+' Line</div>'+
+    '<h1 class="pdp-name">'+p.name+'</h1>'+
+    '<span class="pdp-line-badge" style="'+(lineColors[p.line]||'')+'">'+(lineEmojis[p.line]||'')+' '+(lineNames[p.line]||p.line)+' Line</span>'+
+    '<p class="pdp-desc">'+p.desc+'</p>'+
+    '<div class="pdp-rating"><div class="stars">'+renderStars(p.rating,16)+'</div><span class="pdp-rating-count">'+p.rating+' · '+p.reviews.toLocaleString()+' reviews</span></div>'+
+    '<div class="pdp-price-block"><span class="pdp-price-current">'+formatPrice(p.price)+'</span>'+(p.originalPrice?'<span class="pdp-price-original">'+formatPrice(p.originalPrice)+'</span><span class="pdp-price-discount">-'+d+'%</span>':'')+'</div>'+
+    '<div class="pdp-qty-row"><span class="pdp-qty-label">Jumlah</span><div class="pdp-qty-control"><button class="pdp-qty-btn" onclick="changePdpQty(-1)">−</button><input type="number" class="pdp-qty-input" id="pdpQtyInput" value="1" min="1" max="99" onchange="setPdpQty(this.value)"><button class="pdp-qty-btn" onclick="changePdpQty(1)">+</button></div></div>'+
+    '<div class="pdp-actions"><button class="pdp-add-cart" onclick="pdpAddToCart()"><span class="iconify" data-icon="mdi:cart-plus" data-width="18"></span> Tambah ke Keranjang</button><button class="pdp-buy-now" onclick="pdpBuyNow()"><span class="iconify" data-icon="mdi:flash" data-width="18"></span> Beli Sekarang</button><button class="pdp-wish-btn" id="pdpWishBtn" onclick="togglePdpWish('+p.id+')"><span class="iconify" data-icon="mdi:heart-outline" data-width="22"></span></button></div>'+
+    '<div class="pdp-benefits"><div class="pdp-benefit"><span>🚚</span> Gratis Ongkir</div><div class="pdp-benefit"><span>🔄</span> 30 Hari Retur</div><div class="pdp-benefit"><span>✅</span> 100% Original</div><div class="pdp-benefit"><span>🌿</span> Bahan Alami</div><div class="pdp-benefit"><span>🐰</span> Cruelty-Free</div><div class="pdp-benefit"><span>📦</span> Ready Stock</div></div>';
+  renderPDPUlasan();
+}
+
+// ===== ULASAN PDP =====
+function renderPDPUlasan(){
+  if(!pdpProduct)return;const productName=pdpProduct.name;
+  const productUlasan=globalUlasan.filter(function(u){return u.productName===productName});
+  const safeName=productName.replace(/'/g,"\\'");
+  let listHTML='';
+  if(productUlasan.length===0){listHTML='<div class="ulasan-empty"><span>📝</span>Belum ada ulasan untuk produk ini.<br>Jadilah yang pertama!</div>';}
+  else{listHTML=productUlasan.map(function(r){return '<div class="ulasan-card"><div class="ulasan-card-top"><div class="ulasan-card-author"><img src="'+r.avatar+'" alt="" class="ulasan-avatar"><div class="ulasan-author-info"><h4>'+r.name+'</h4><span>Pengguna SKIN1004</span></div></div><div class="ulasan-card-date">'+r.date+'</div></div><div class="ulasan-card-stars">'+renderStars(r.rating,14)+'</div><div class="ulasan-card-text">'+r.text+'</div></div>';}).join('');}
+  
+  document.getElementById('pdpUlasan').innerHTML=
+    '<div class="ulasan-header"><div class="ulasan-header-left"><h2>💬 Ulasan Pengguna</h2><span class="ulasan-count-badge">'+productUlasan.length+' ulasan</span></div></div>'+
+    '<div class="ulasan-grid"><div class="ulasan-list" id="pdpUlasanList">'+listHTML+'</div>'+
+    '<div class="ulasan-form-wrap"><h3>Tambah Ulasan Baru</h3><p class="ulasan-form-sub">Bagikan pengalamanmu dengan '+productName+'</p>'+
+    '<form class="ulasan-form" onsubmit="submitUlasan(event,\''+safeName+'\')">'+
+    '<div><label>Nama</label><input type="text" id="ulasanName" placeholder="Nama kamu" required></div>'+
+    '<div><label>Rating</label><div class="ulasan-star-input" id="ulasanStarInput">'+[1,2,3,4,5].map(function(n){return '<button type="button" data-val="'+n+'" onclick="setUlasanStar('+n+')">★</button>'}).join('')+'<span class="ulasan-star-label" id="ulasanStarLabel">Pilih rating</span></div></div>'+
+    '<div><label>Ulasan</label><textarea id="ulasanText" placeholder="Ceritakan pengalamanmu..." required></textarea></div>'+
+    '<button type="submit" class="ulasan-submit"><span class="iconify" data-icon="mdi:send" data-width="16"></span> KIRIM ULASAN</button></form></div></div>';
+}
+
+let selectedUlasanStar=0;
+function setUlasanStar(n){
+  selectedUlasanStar=n;
+  document.querySelectorAll('#ulasanStarInput button').forEach(function(btn,i){btn.classList.toggle('active',i<n)});
+  const labels=['','Kurang','Cukup','Bagus','Sangat Bagus','Luar Biasa!'];
+  document.getElementById('ulasanStarLabel').textContent=labels[n]||'Pilih rating';
+}
+
+function submitUlasan(e,productName){
+  e.preventDefault();
+  const name=document.getElementById('ulasanName').value.trim();
+  const text=document.getElementById('ulasanText').value.trim();
+  if(!name||!text){showToast('⚠️ Lengkapi semua field!');return}
+  if(selectedUlasanStar===0){showToast('⚠️ Pilih rating dulu!');return}
+  const now=new Date();
+  const months=['Januari','Februari','Maret','April','Mei','Juni','Juli','Agustus','September','Oktober','November','Desember'];
+  const newReview = {productName:productName,name:name,rating:selectedUlasanStar,text:text,date:now.getDate()+' '+months[now.getMonth()]+' '+now.getFullYear(),avatar:'https://picsum.photos/seed/user-'+Date.now()+'/80/80.jpg'};
+  globalUlasan.unshift(newReview);
+  selectedUlasanStar=0;
+  renderPDPUlasan();renderDetailUlasan();
+  showToast('✅ Ulasan berhasil dikirim! Terima kasih 💕');
+  // Send to backend API
+  apiClient.mutation('chat.sendMessage', { message: `New review for ${productName}: ${text}`, sessionId: 'reviews' });
+}
+
+// ===== ULASAN HALAMAN 3 =====
+function renderDetailUlasan(){
+  const grid=document.getElementById('detailUlasanGrid');if(!grid)return;
+  if(globalUlasan.length===0){grid.innerHTML='<div class="detail-ulasan-empty" style="grid-column:1/-1;"><span>📝</span>Belum ada ulasan.</div>';return}
+  grid.innerHTML=globalUlasan.slice(0,8).map(function(r){
+    return '<div class="detail-ulasan-card"><div class="ulasan-card-top"><div class="ulasan-card-author"><img src="'+r.avatar+'" alt="" class="ulasan-avatar"><div class="ulasan-author-info"><h4>'+r.name+'</h4><span>Pengguna SKIN1004</span></div></div><div class="ulasan-card-date">'+r.date+'</div></div><div class="ulasan-card-stars">'+renderStars(r.rating,14)+'</div><div class="ulasan-card-text">'+r.text+'</div><div class="ulasan-card-product">🍊 '+r.productName+'</div></div>';
+  }).join('');
+}
+
+// ===== PDP INTERACTIONS =====
+function selectThumb(i){currentThumbIdx=i;document.getElementById('pdpMainImg').src=pdpImages[i];document.querySelectorAll('.pdp-thumb').forEach(function(t,j){t.classList.toggle('active',j===i)})}
+function changePdpQty(d){pdpQty=Math.max(1,Math.min(99,pdpQty+d));document.getElementById('pdpQtyInput').value=pdpQty}
+function setPdpQty(v){pdpQty=Math.max(1,Math.min(99,parseInt(v)||1));document.getElementById('pdpQtyInput').value=pdpQty}
+function pdpAddToCart(){if(!pdpProduct)return;cartCount+=pdpQty;updateCartCount();showToast('🛒 '+pdpProduct.name+' (×'+pdpQty+') ditambahkan ke keranjang!')}
+function pdpBuyNow(){if(!pdpProduct)return;openCheckout(pdpProduct,pdpQty)}
+function togglePdpWish(id){
+  const btn=document.getElementById('pdpWishBtn');btn.classList.toggle('liked');
+  const icon=btn.querySelector('.iconify');
+  if(btn.classList.contains('liked')){icon.setAttribute('data-icon','mdi:heart');showToast('💕 Ditambahkan ke wishlist!');apiClient.mutation('wishlist.add', { productId: id });}
+  else{icon.setAttribute('data-icon','mdi:heart-outline');showToast('Dihapus dari wishlist');apiClient.mutation('wishlist.remove', { productId: id });}
+}
+
+// ===== LIGHTBOX =====
+let lightboxZoomed=false;
+function openLightbox(){if(!pdpImages.length)return;lightboxZoomed=false;document.getElementById('lightboxImg').src=pdpImages[currentThumbIdx];document.getElementById('lightboxImg').classList.remove('zoomed');document.getElementById('lightboxCounter').textContent=(currentThumbIdx+1)+' / '+pdpImages.length;document.getElementById('lightbox').classList.add('active');document.body.style.overflow='hidden'}
+function closeLightbox(){document.getElementById('lightbox').classList.remove('active');document.body.style.overflow=''}
+function toggleLightboxZoom(){const img=document.getElementById('lightboxImg');lightboxZoomed=!lightboxZoomed;img.classList.toggle('zoomed',lightboxZoomed)}
+function lightboxPrev(){currentThumbIdx=(currentThumbIdx-1+pdpImages.length)%pdpImages.length;document.getElementById('lightboxImg').src=pdpImages[currentThumbIdx];document.getElementById('lightboxImg').classList.remove('zoomed');lightboxZoomed=false;document.getElementById('lightboxCounter').textContent=(currentThumbIdx+1)+' / '+pdpImages.length;selectThumb(currentThumbIdx)}
+function lightboxNext(){currentThumbIdx=(currentThumbIdx+1)%pdpImages.length;document.getElementById('lightboxImg').src=pdpImages[currentThumbIdx];document.getElementById('lightboxImg').classList.remove('zoomed');lightboxZoomed=false;document.getElementById('lightboxCounter').textContent=(currentThumbIdx+1)+' / '+pdpImages.length;selectThumb(currentThumbIdx)}
+document.getElementById('lightbox').addEventListener('click',function(e){if(e.target===document.getElementById('lightbox'))closeLightbox()});
+document.addEventListener('keydown',function(e){if(!document.getElementById('lightbox').classList.contains('active'))return;if(e.key==='Escape')closeLightbox();if(e.key==='ArrowLeft')lightboxPrev();if(e.key==='ArrowRight')lightboxNext()});
+
+// ===== CHECKOUT =====
+let checkoutProduct=null;let checkoutQty=1;
+function openCheckout(product,qty){
+  checkoutProduct=product;checkoutQty=qty||1;const p=product;const total=p.price*checkoutQty;
+  document.getElementById('checkoutContent').innerHTML=
+    '<div class="checkout-product"><img src="'+(p.image||'')+'" alt=""><div class="checkout-product-info"><h4>'+p.name+'</h4><p>'+(checkoutQty>1?'× '+checkoutQty:'')+'</p><div class="checkout-price">'+formatPrice(total)+'</div></div></div>'+
+    '<div class="checkout-row"><div class="checkout-field"><label>Nama Lengkap</label><input type="text" id="coName" placeholder="Nama penerima" required></div><div class="checkout-field"><label>No. WhatsApp</label><input type="tel" id="coPhone" placeholder="08xxxxxxxxxx" required></div></div>'+
+    '<div class="checkout-field"><label>Alamat Pengiriman</label><textarea id="coAddress" placeholder="Alamat lengkap..." required></textarea></div>'+
+    '<div class="checkout-row"><div class="checkout-field"><label>Kota</label><input type="text" id="coCity" placeholder="Jakarta" required></div><div class="checkout-field"><label>Kode Pos</label><input type="text" id="coZip" placeholder="12345" required></div></div>'+
+    '<div class="checkout-field"><label>Metode Pembayaran</label><select id="coPayment"><option>Transfer Bank (BCA)</option><option>Transfer Bank (Mandiri)</option><option>GoPay</option><option>OVO</option><option>DANA</option><option>ShopeePay</option><option>COD (Bayar di Tempat)</option></select></div>'+
+    '<div class="checkout-total"><span>Total Pembayaran</span><span>'+formatPrice(total)+'</span></div>'+
+    '<button class="checkout-submit" onclick="processCheckout()">🛒 Konfirmasi Pesanan</button>';
+  document.getElementById('checkoutModal').classList.add('active');document.body.style.overflow='hidden';
+}
+function closeCheckout(){document.getElementById('checkoutModal').classList.remove('active');document.body.style.overflow=''}
+
+function processCheckout(){
+  const name=document.getElementById('coName').value.trim();
+  const phone=document.getElementById('coPhone').value.trim();
+  const address=document.getElementById('coAddress').value.trim();
+  const city=document.getElementById('coCity').value.trim();
+  const zip = document.getElementById('coZip').value.trim();
+  const payment = document.getElementById('coPayment').value;
+  
+  if(!name||!phone||!address||!city){showToast('⚠️ Lengkapi data pengiriman!');return}
+  closeCheckout();
+  
+  if(checkoutProduct&&checkoutProduct.name){cartCount+=checkoutQty;updateCartCount()}
+  const total=checkoutProduct?checkoutProduct.price*checkoutQty:0;
+  
+  // Send order to Backend API
+  apiClient.mutation('orders.create', {
+    email: phone + '@skin1004.id', // Using phone as identifier
+    items: [{ productId: checkoutProduct?.id, quantity: checkoutQty, price: checkoutProduct?.price }],
+    totalAmount: total,
+    shippingAddress: { name, phone, address, city, postalCode: zip }
+  }).then(apiResult => {
+    const orderNumber = apiResult?.orderNumber || 'ORD-' + Date.now();
+    document.getElementById('successMsg').textContent='Terima kasih, '+name+'! Pesanan '+(checkoutProduct?checkoutProduct.name:'')+' ('+checkoutQty+' pcs) sebesar '+formatPrice(total)+' sedang diproses.\nNomor Pesanan: '+orderNumber;
+    document.getElementById('successModal').classList.add('active');
+    document.body.style.overflow='hidden';
+  });
+}
+
+function closeSuccess(){document.getElementById('successModal').classList.remove('active');document.body.style.overflow=''}
+document.getElementById('checkoutModal').addEventListener('click',function(e){if(e.target===document.getElementById('checkoutModal'))closeCheckout()});
+
+// ===== ORDER TRACKER =====
+function showOrderTracker(){document.getElementById('orderTrackerModal').classList.add('active');document.body.style.overflow='hidden'}
+function closeOrderTracker(){document.getElementById('orderTrackerModal').classList.remove('active');document.body.style.overflow=''}
+
+function trackOrder(){
+  const orderNum = document.getElementById('orderNumberInput').value.trim();
+  if(!orderNum){showToast('⚠️ Masukkan nomor pesanan!');return}
+  
+  const resultDiv = document.getElementById('orderTrackerResult');
+  resultDiv.style.display = 'block';
+  resultDiv.innerHTML = '<p style="text-align:center;color:var(--gray-400);">Mencari pesanan...</p>';
+  
+  // Try API first
+  apiClient.query('orders.getByNumber', orderNum).then(apiOrder => {
+    if(apiOrder) {
+      renderOrderTrackerResult(apiOrder);
+    } else {
+      // Fallback mock data
+      const mockOrder = { orderNumber: orderNum, status: 'shipped', email: 'user@skin1004.id', totalAmount: '350000', createdAt: new Date().toISOString() };
+      renderOrderTrackerResult(mockOrder);
+    }
+  });
+}
+
+function renderOrderTrackerResult(order){
+  const statusMap = ['pending','confirmed','shipped','delivered'];
+  const currentIdx = statusMap.indexOf(order.status);
+  
+  const resultDiv = document.getElementById('orderTrackerResult');
+  resultDiv.innerHTML =
+    '<div style="background:var(--pink-50);border-radius:14px;padding:20px;margin-bottom:16px;">'+
+      '<div style="display:flex;justify-content:space-between;margin-bottom:8px;"><span style="font-weight:600;">'+order.orderNumber+'</span><span style="font-size:12px;color:var(--gray-500);">'+new Date(order.createdAt).toLocaleDateString('id-ID')+'</span></div>'+
+      '<div style="font-size:14px;color:var(--gray-600);">Total: <strong>'+formatPrice(Number(order.totalAmount))+'</strong></div>'+
+    '</div>'+
+    '<div class="tracker-status-grid">'+
+      '<div class="tracker-status-step '+(currentIdx>=0?'done':'pending')+'">📦 Dipesan</div>'+
+      '<div class="tracker-status-step '+(currentIdx>=1?'done':currentIdx===0?'current':'pending')+'">✅ Dikonfirmasi</div>'+
+      '<div class="tracker-status-step '+(currentIdx>=2?'done':currentIdx===1?'current':'pending')+'">🚚 Dikirim</div>'+
+      '<div class="tracker-status-step '+(currentIdx>=3?'done':currentIdx===2?'current':'pending')+'">🎉 Selesai</div>'+
+    '</div>'+
+    '<p style="font-size:13px;color:var(--gray-500);text-align:center;">Status terbaru akan dikirim via email & notifikasi WhatsApp.</p>';
+}
+
+// ===== SLIDER =====
+let currentSlide=0;const totalSlides=3;
+const sliderTrack=document.getElementById('sliderTrack');const dotsContainer=document.getElementById('sliderDots');
+for(let i=0;i<totalSlides;i++){const dot=document.createElement('button');dot.className='slider-dot '+(i===0?'active':'')+' '+(i===1?'dark-dot':'');dot.onclick=function(){goToSlide(i)};dotsContainer.appendChild(dot)}
+function goToSlide(i){currentSlide=i;sliderTrack.style.transform='translateX(-'+currentSlide*100+'%)';document.querySelectorAll('.slider-dot').forEach(function(d,j){d.classList.toggle('active',j===currentSlide)})}
+function nextSlide(){goToSlide((currentSlide+1)%totalSlides)}function prevSlide(){goToSlide((currentSlide-1+totalSlides)%totalSlides)}
+let autoSlideInterval=setInterval(nextSlide,5000);
+document.getElementById('heroSlider').addEventListener('mouseenter',function(){clearInterval(autoSlideInterval)});
+document.getElementById('heroSlider').addEventListener('mouseleave',function(){autoSlideInterval=setInterval(nextSlide,5000)});
+let touchStartX=0;const heroSlider=document.getElementById('heroSlider');
+heroSlider.addEventListener('touchstart',function(e){touchStartX=e.touches[0].clientX},{passive:true});
+heroSlider.addEventListener('touchend',function(e){const d=touchStartX-e.changedTouches[0].clientX;if(Math.abs(d)>50){d>0?nextSlide():prevSlide()}});
+
+// ===== SEARCH =====
+function toggleSearch(){const o=document.getElementById('searchOverlay');o.classList.toggle('active');if(o.classList.contains('active'))document.getElementById('searchInput').focus()}
+function closeSearchOutside(e){if(e.target===document.getElementById('searchOverlay'))document.getElementById('searchOverlay').classList.remove('active')}
+function handleSearch(q){
+  if(!q.trim()){renderAllProducts(currentFilter);return}
+  // Try API Search first
+  apiClient.query('products.list', { search: q }).then(apiResults => {
+    if(apiResults && apiResults.length) {
+      renderProductGridUI(apiResults);
+    } else {
+      // Fallback local search
+      const filtered=allProductsData.filter(function(p){return p.name.toLowerCase().includes(q.toLowerCase())||p.desc.toLowerCase().includes(q.toLowerCase())||p.brand.toLowerCase().includes(q.toLowerCase())});
+      currentFilter='all';document.querySelectorAll('.line-tab').forEach(function(t){t.classList.remove('active')});document.querySelector('.line-tab').classList.add('active');
+      renderProductGridUI(filtered);
+    }
+  });
+}
+function toggleMobileNav(){document.getElementById('mobileNav').classList.toggle('active');document.getElementById('mobileNavOverlay').classList.toggle('active')}
+
+// ===== CART & WISHLIST =====
+let cartCount=0;
+let wishlistItems = JSON.parse(localStorage.getItem('skin1004_wishlist') || '[]');
+
+function updateCartCount(){document.querySelectorAll('.cart-count,#cartCountMain').forEach(function(el){el.textContent=cartCount})}
+function addToCart(n){cartCount++;updateCartCount();showToast('🛒 '+n+' ditambahkan ke keranjang!')}
+function addBundleToCart(id){const b=bundles.find(function(x){return x.id===id});if(!b)return;cartCount++;updateCartCount();showToast('🎁 '+b.name+' ditambahkan ke keranjang!')}
+function toggleCartPanel(){showToast(cartCount > 0 ? '🛒 Kamu punya '+cartCount+' item di keranjang' : 'Keranjang kamu kosong')}
+function handleAuthClick(){showToast('Fitur login segera hadir!')}
+
+function toggleWish(btn, productId){
+  btn.classList.toggle('liked');const icon=btn.querySelector('.iconify');
+  if(btn.classList.contains('liked')){
+    icon.setAttribute('data-icon','mdi:heart');showToast('💕 Ditambahkan ke wishlist!');
+    if(!wishlistItems.includes(productId)) wishlistItems.push(productId);
+    apiClient.mutation('wishlist.add', { productId });
+  } else {
+    icon.setAttribute('data-icon','mdi:heart-outline');
+    wishlistItems = wishlistItems.filter(id => id !== productId);
+    apiClient.mutation('wishlist.remove', { productId });
+  }
+  localStorage.setItem('skin1004_wishlist', JSON.stringify(wishlistItems));
+}
+
+function showToast(m){const c=document.getElementById('toastContainer');const t=document.createElement('div');t.className='toast';t.innerHTML='<span class="toast-icon"><span class="iconify" data-icon="mdi:check-circle" data-width="18"></span></span>'+m;c.appendChild(t);setTimeout(function(){t.remove()},3000)}
+function showPopup(){document.getElementById('popupOverlay').classList.add('active')}function closePopup(){document.getElementById('popupOverlay').classList.remove('active')}
+function popupSubscribe(){const e=document.getElementById('popupEmail').value;if(e){closePopup();showToast('🎉 Kode diskon sudah dikirim ke emailmu!')}}
+setTimeout(showPopup,3000);
+function subscribeNewsletter(){const e=document.getElementById('newsletterEmail').value;if(e){showToast('✨ Berhasil berlangganan! Cek email untuk diskon 15%');document.getElementById('newsletterEmail').value=''}}
+
+// ===== CHAT WIDGET =====
+let chatSessionId = 'session-' + Date.now();
+function toggleChatPanel(){
+  const panel = document.getElementById('chatPanel');
+  const toggleBtn = document.getElementById('chatToggleBtn');
+  panel.classList.toggle('active');
+  if(panel.classList.contains('active')){
+    const notif = toggleBtn.querySelector('.chat-notif');
+    if(notif) notif.style.display = 'none';
+  }
+}
+
+function sendChatMessage(){
+  const input = document.getElementById('chatInput');
+  const msg = input.value.trim();
+  if(!msg) return;
+  
+  const msgContainer = document.getElementById('chatMessages');
+  msgContainer.innerHTML += '<div class="chat-msg user">'+msg+'</div>';
+  input.value = '';
+  
+  // Show typing indicator
+  document.getElementById('chatTyping').style.display = 'block';
+  msgContainer.scrollTop = msgContainer.scrollHeight;
+  
+  // Try API first, fallback to local auto-reply
+  apiClient.mutation('chat.sendMessage', { message: msg, sessionId: chatSessionId }).then(apiRes => {
+    document.getElementById('chatTyping').style.display = 'none';
+    const botReply = apiRes?.response || getAutoReply(msg);
+    msgContainer.innerHTML += '<div class="chat-msg bot">'+botReply+'</div>';
+    msgContainer.scrollTop = msgContainer.scrollHeight;
+  });
+}
+
+// Fallback chatbot logic
+function getAutoReply(msg){
+  const m = msg.toLowerCase();
+  if(m.includes('jerawat')) return 'Untuk jerawat, kami rekomendasikan 🍵 Tea-Trica Line! Relief Ampoule dan B5 Cream sangat membantu meredakan jerawat aktif. Mau lihat produknya?';
+  if(m.includes('kering') || m.includes('hidrasi')) return 'Kulit kering butuh hidrasi ekstra! 💧 Coba Hyalu-Cica Line dengan 7 jenis Hyaluronic Acid. Water-Fit Sun Serum juga bagus untuk melembapkan sambil melindungi UV.';
+  if(m.includes('sensitif') || m.includes('kemerahan')) return 'Kulit sensitif butuh yang gentle! 🍊 Centella Ampoule adalah bestseller kami untuk menenangkan kulit. Jangan lupa pakai sunscreen setiap hari ya!';
+  if(m.includes('brightening') || m.includes('flek')) return 'Flek hitam bisa diatasi dengan ✨ Tone Brightening Line! Capsule Ampoule dengan Glutathione sangat efektif mencerahkan. Gunakan rutin 2x sehari untuk hasil optimal.';
+  if(m.includes('pores') || m.includes('minyak') || m.includes('pori')) return 'Pori besar & kulit berminyak? 🌸 Poremizing Line solusinya! Fresh Ampoule dan Light Gel Cream bisa kontrol sebum tanpa bikin kulit kering.';
+  if(m.includes('halo') || m.includes('hai') || m.includes('hi')) return 'Hai! 👋 Selamat datang di SKIN1004! Mau cari produk untuk masalah kulit apa nih? Ceritakan aku bisa bantu rekomendasikan!';
+  return 'Terima kasih sudah bertanya! 💕 Untuk rekomendasi yang tepat, ceritakan jenis kulit dan masalah utamamu ya. Atau kamu bisa cek Line Guide kami untuk panduan lengkap!';
+}
+
+// ===== SCROLL & REVEAL =====
+const header=document.getElementById('header');const backToTopBtn=document.getElementById('backToTop');
+window.addEventListener('scroll',function(){if(header)header.classList.toggle('scrolled',window.scrollY>50);backToTopBtn.classList.toggle('visible',window.scrollY>500)});
+function revealOnScroll(){document.querySelectorAll('.reveal').forEach(function(el){const r=el.getBoundingClientRect();if(r.top<window.innerHeight-80)el.classList.add('active')})}
+window.addEventListener('scroll',revealOnScroll);
+window.addEventListener('load',revealOnScroll);
+document.getElementById('popupOverlay').addEventListener('click',function(e){if(e.target===document.getElementById('popupOverlay'))closePopup()});
+
+// Initial render detail ulasan
+renderDetailUlasan();
+</script>
+</body>
+</html>
